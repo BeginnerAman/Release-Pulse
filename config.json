@@ -1,0 +1,51 @@
+{
+  "siteTitle": "Release Pulse",
+  "owner": "BeginnerAman",
+  "repoName": "Release-Pulse",
+  "mode": "auto",
+  "includePrivate": false,
+  "includeForks": false,
+  "includeArchived": false,
+  "includeDrafts": false,
+  "includePrereleases": true,
+  "includeZeroAssetReleases": true,
+  "excludeRepos": [
+    "Release-Pulse"
+  ],
+  "repos": [],
+  "metadata": {},
+  "platformRules": [
+    {
+      "platform": "Android",
+      "extensions": [".apk", ".aab"]
+    },
+    {
+      "platform": "Windows",
+      "extensions": [".exe", ".msi", ".msix", ".appx", ".appxbundle"]
+    },
+    {
+      "platform": "macOS",
+      "extensions": [".dmg", ".pkg"]
+    },
+    {
+      "platform": "Linux",
+      "extensions": [".appimage", ".deb", ".rpm", ".snap", ".flatpak"]
+    },
+    {
+      "platform": "iOS",
+      "extensions": [".ipa"]
+    },
+    {
+      "platform": "Archive",
+      "extensions": [".tar.gz", ".tar.xz", ".tar.bz2", ".tgz", ".zip", ".7z", ".rar"]
+    },
+    {
+      "platform": "Checksum",
+      "extensions": [".sha256", ".sha512", ".sha1", ".md5", ".sig", ".asc", ".blockmap"]
+    },
+    {
+      "platform": "Other",
+      "extensions": []
+    }
+  ]
+}
