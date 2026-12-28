@@ -1,6 +1,6 @@
 # Release Pulse
 
-Production-grade **GitHub App Downloads Analytics Dashboard** hosted live on **GitHub Pages** and kept fresh automatically by **GitHub Actions** — with **zero client-side GitHub API calls** and zero rate-limit issues.
+Production-grade **GitHub App Downloads Analytics Dashboard** hosted live on **GitHub Pages** and kept fresh automatically by **GitHub Actions** - with **zero client-side GitHub API calls** and zero rate-limit issues.
 
 - **Live Dashboard:** https://BeginnerAman.github.io/Release-Pulse/
 - **Repository:** https://github.com/BeginnerAman/Release-Pulse

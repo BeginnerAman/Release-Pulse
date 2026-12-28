@@ -1,0 +1,23 @@
+# Release Pulse
+
+> Zero-rate-limit GitHub App Downloads Analytics Dashboard built with React, TypeScript, Vite, Tailwind CSS, and Recharts, powered by GitHub Actions and hosted on GitHub Pages.
+
+## Overview
+- Live Dashboard: https://BeginnerAman.github.io/Release-Pulse/
+- Source Repository: https://github.com/BeginnerAman/Release-Pulse
+- Owner: Aman Vishwakarma (BeginnerAman) - https://github.com/BeginnerAman
+
+## What It Tracks
+Release Pulse automatically discovers public GitHub repositories with Releases owned by `BeginnerAman`, fetches release metadata and asset download counts every 6 hours via GitHub Actions, and stores static snapshots in `public/data/stats.json` and `public/data/history.json`.
+
+## Key Features
+- Zero client-side GitHub API calls (no 60 req/hr rate limit).
+- Daily cumulative UTC snapshots for real +24h and +7d download deltas and trend charts.
+- Interactive Top Apps bar chart and Platform & File Type breakdown donut chart (.apk, .aab, .exe, .zip, .dmg, .AppImage, etc.).
+- Searchable, filterable, sortable Apps Overview with Cards and Table views.
+- Slide-over App Detail Drawer with release-by-release and asset-by-asset download breakdowns.
+- Persistent Dark and Light themes plus one-click CSV and JSON export.
+
+## Data Endpoints (Static JSON)
+- Full current dataset: https://BeginnerAman.github.io/Release-Pulse/data/stats.json
+- Daily historical snapshots: https://BeginnerAman.github.io/Release-Pulse/data/history.json
