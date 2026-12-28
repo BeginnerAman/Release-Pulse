@@ -21,3 +21,10 @@ Release Pulse automatically discovers public GitHub repositories with Releases o
 ## Data Endpoints (Static JSON)
 - Full current dataset: https://BeginnerAman.github.io/Release-Pulse/data/stats.json
 - Daily historical snapshots: https://BeginnerAman.github.io/Release-Pulse/data/history.json
+
+## Quick FAQ
+- Avoids rate limits: fetches data in GitHub Actions and serves static JSON (zero client-side API calls).
+- Update frequency: every 6 hours UTC, on config changes, or manual workflow_dispatch.
+- Growth history: one idempotent daily UTC snapshot stored in history.json.
+- Hosting cost: free on GitHub Actions and GitHub Pages (no backend server or database).
+

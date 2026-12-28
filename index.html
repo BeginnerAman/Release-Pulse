@@ -96,6 +96,51 @@
               "alternateName": "BeginnerAman",
               "url": "https://github.com/BeginnerAman"
             }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does Release Pulse avoid GitHub API rate limits?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Release Pulse fetches release statistics on a schedule inside GitHub Actions using GITHUB_TOKEN and commits static JSON files (stats.json and history.json). The browser dashboard only reads those static files and makes zero client-side GitHub API calls."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How often are download stats updated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Update Release Stats workflow runs every 6 hours UTC, whenever config.json or scripts/fetch-stats.mjs changes, and on manual workflow_dispatch runs. It commits and redeploys GitHub Pages only when data actually changes."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Release Pulse calculate daily and 7-day download deltas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Release Pulse stores one idempotent daily UTC snapshot in public/data/history.json so it can compute real +24h and +7d growth deltas and plot cumulative trend charts across days."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can Release Pulse track private repositories?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "By default it tracks only public repositories using the built-in GITHUB_TOKEN. To track private repositories, set includePrivate to true in config.json and supply a Personal Access Token as a repository secret in GitHub Actions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Release Pulse free to host?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. It uses GitHub Actions for scheduled data collection and GitHub Pages for static hosting with no backend server or database required."
+                }
+              }
+            ]
           }
         ]
       }

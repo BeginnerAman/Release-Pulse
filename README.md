@@ -103,6 +103,25 @@ gh run watch
 
 ---
 
+## FAQ
+
+**How does Release Pulse avoid GitHub API rate limits?**  
+Data is collected inside GitHub Actions using `GITHUB_TOKEN` and saved as static JSON (`public/data/stats.json` and `public/data/history.json`). The dashboard never makes unauthenticated client-side GitHub API calls.
+
+**How often are download stats updated?**  
+Every 6 hours (UTC) via `.github/workflows/update-stats.yml`, whenever `config.json` or `scripts/fetch-stats.mjs` changes, or on manual `workflow_dispatch`. It commits and redeploys only when data actually changes.
+
+**How are `+24h` and `+7d` growth deltas calculated?**  
+The collector keeps one idempotent daily UTC snapshot per date in `public/data/history.json`. Same-day runs update today's entry in place without creating duplicates.
+
+**Can Release Pulse track private repositories?**  
+By default it tracks only public repositories using the built-in `GITHUB_TOKEN`. To include private repos, set `"includePrivate": true` in `config.json` and pass a Personal Access Token (PAT) via repository secrets in `update-stats.yml`.
+
+**Is Release Pulse free to host?**  
+Yes. It runs entirely on GitHub Actions and GitHub Pages with no backend server or database required.
+
+---
+
 ## Project Structure
 
 ```text
