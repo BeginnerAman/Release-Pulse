@@ -1,7 +1,7 @@
 {
   "owner": "BeginnerAman",
   "timezone": "UTC",
-  "updatedAt": "2026-12-28T15:05:01.654Z",
+  "updatedAt": "2026-12-28T17:59:44.490Z",
   "baselineDate": "2026-12-28",
   "baselineCapturedAt": "2026-12-28T11:28:30.020Z",
   "baselineAssets": {
@@ -216,7 +216,7 @@
     "734036171": 9,
     "734038930": 13,
     "739661220": 1,
-    "739661222": 1,
+    "739661222": 3,
     "746816291": 1,
     "746816330": 6,
     "750009145": 3,
@@ -396,10 +396,23 @@
   },
   "today": {
     "date": "2026-12-28",
-    "totalDelta": 3,
-    "appsCount": 1,
-    "assetsCount": 3,
+    "totalDelta": 5,
+    "appsCount": 2,
+    "assetsCount": 4,
     "events": [
+      {
+        "assetId": 739661222,
+        "app": "RenameSense",
+        "displayName": "RenameSense",
+        "tagName": "v3.0.0",
+        "assetName": "RenameSense-3.0.0-Setup.exe",
+        "platform": "Windows",
+        "extension": ".exe",
+        "delta": 2,
+        "currentCount": 3,
+        "downloadUrl": "https://github.com/BeginnerAman/RenameSense/releases/download/v3.0.0/RenameSense-3.0.0-Setup.exe",
+        "releaseUrl": "https://github.com/BeginnerAman/RenameSense/releases/tag/v3.0.0"
+      },
       {
         "assetId": 746816330,
         "app": "smart-file-sync",
