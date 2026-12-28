@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T11:28:30.020Z",
+  "generatedAt": "2026-12-28T11:42:23.815Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 820,
+    "totalDownloads": 823,
     "totalApps": 16,
     "totalReleases": 112,
     "totalAssets": 193,
@@ -13,12 +13,12 @@
     "platformBreakdown": {
       "Archive": 352,
       "Android": 328,
-      "Windows": 140
+      "Windows": 143
     },
     "extensionBreakdown": {
       ".zip": 352,
       ".apk": 327,
-      ".exe": 140,
+      ".exe": 143,
       ".aab": 1
     }
   },
@@ -3610,13 +3610,13 @@
       "latestReleaseName": "Smart File Sync v4.2.0 — Kernel DMA FastCopy, Sliding Window Engine & Zero-Lag UI",
       "latestReleaseDate": "2026-11-14T05:19:48Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.2.0",
-      "latestReleaseDownloads": 6,
+      "latestReleaseDownloads": 7,
       "totalReleases": 3,
       "totalAssets": 6,
       "totalSizeBytes": 161379497,
-      "totalDownloads": 36,
+      "totalDownloads": 39,
       "platformBreakdown": {
-        "Windows": 25,
+        "Windows": 28,
         "Archive": 11
       },
       "releases": [
@@ -3629,11 +3629,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.2.0",
-          "totalDownloads": 6,
+          "totalDownloads": 7,
           "assetCount": 2,
           "totalSizeBytes": 49475627,
           "platformBreakdown": {
-            "Windows": 5,
+            "Windows": 6,
             "Archive": 1
           },
           "assets": [
@@ -3643,8 +3643,8 @@
               "platform": "Windows",
               "extension": ".exe",
               "sizeBytes": 24759046,
-              "downloadCount": 5,
-              "sharePercent": 83.3,
+              "downloadCount": 6,
+              "sharePercent": 85.7,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.2.0/SmartFileSync.exe",
               "createdAt": "2026-11-14T08:22:02Z",
@@ -3657,7 +3657,7 @@
               "extension": ".zip",
               "sizeBytes": 24716581,
               "downloadCount": 1,
-              "sharePercent": 16.7,
+              "sharePercent": 14.3,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.2.0/SmartFileSync-Portable.zip",
               "createdAt": "2026-11-14T08:22:00Z",
@@ -3674,11 +3674,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.1.0",
-          "totalDownloads": 18,
+          "totalDownloads": 19,
           "assetCount": 2,
           "totalSizeBytes": 55957366,
           "platformBreakdown": {
-            "Windows": 11,
+            "Windows": 12,
             "Archive": 7
           },
           "assets": [
@@ -3688,8 +3688,8 @@
               "platform": "Windows",
               "extension": ".exe",
               "sizeBytes": 27982964,
-              "downloadCount": 11,
-              "sharePercent": 61.1,
+              "downloadCount": 12,
+              "sharePercent": 63.2,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.1.0/SmartFileSync.exe",
               "createdAt": "2026-09-26T04:25:59Z",
@@ -3702,7 +3702,7 @@
               "extension": ".zip",
               "sizeBytes": 27974402,
               "downloadCount": 7,
-              "sharePercent": 38.9,
+              "sharePercent": 36.8,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.1.0/SmartFileSync-Portable.zip",
               "createdAt": "2026-09-26T04:28:29Z",
@@ -3719,11 +3719,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.0.0",
-          "totalDownloads": 12,
+          "totalDownloads": 13,
           "assetCount": 2,
           "totalSizeBytes": 55946504,
           "platformBreakdown": {
-            "Windows": 9,
+            "Windows": 10,
             "Archive": 3
           },
           "assets": [
@@ -3733,8 +3733,8 @@
               "platform": "Windows",
               "extension": ".exe",
               "sizeBytes": 27981060,
-              "downloadCount": 9,
-              "sharePercent": 75,
+              "downloadCount": 10,
+              "sharePercent": 76.9,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.0.0/SmartFileSync.exe",
               "createdAt": "2026-08-15T16:04:04Z",
@@ -3747,7 +3747,7 @@
               "extension": ".zip",
               "sizeBytes": 27965444,
               "downloadCount": 3,
-              "sharePercent": 25,
+              "sharePercent": 23.1,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.0.0/SmartFileSync-Portable.zip",
               "createdAt": "2026-08-15T16:04:03Z",
