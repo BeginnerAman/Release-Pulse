@@ -2,6 +2,7 @@
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
+  "timezone": "UTC",
   "mode": "auto",
   "includePrivate": false,
   "includeForks": false,

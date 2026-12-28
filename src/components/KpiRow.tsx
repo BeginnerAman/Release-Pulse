@@ -15,6 +15,7 @@ import {
 interface KpiRowProps {
   stats: StatsData;
   deltas: DeltaSummary;
+  todayDelta?: number;
 }
 
 function DeltaPill({ label, value }: { label: string; value: number }) {
@@ -38,7 +39,7 @@ function DeltaPill({ label, value }: { label: string; value: number }) {
   );
 }
 
-export function KpiRow({ stats, deltas }: KpiRowProps) {
+export function KpiRow({ stats, deltas, todayDelta = 0 }: KpiRowProps) {
   const { totals, apps } = stats;
   const topApp = apps[0] ?? null;
   const topAppShare =
@@ -85,6 +86,7 @@ export function KpiRow({ stats, deltas }: KpiRowProps) {
         </div>
 
         <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          {todayDelta > 0 ? <DeltaPill label="today" value={todayDelta} /> : null}
           {deltas.hasHistory && deltas.delta24h !== null ? (
             <>
               <DeltaPill label="24h" value={deltas.delta24h} />
@@ -92,11 +94,11 @@ export function KpiRow({ stats, deltas }: KpiRowProps) {
                 <DeltaPill label="7d" value={deltas.delta7d} />
               ) : null}
             </>
-          ) : (
+          ) : todayDelta === 0 ? (
             <span className="inline-flex items-center rounded-md border border-[var(--border-subtle)] bg-[var(--surface-muted)] px-2 py-0.5 text-[11px] font-medium text-[var(--text-muted)]">
               Day 1 baseline · tracking daily deltas
             </span>
-          )}
+          ) : null}
         </div>
       </article>
 

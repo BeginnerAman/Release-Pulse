@@ -20,10 +20,11 @@ type ViewMode = 'cards' | 'table';
 
 interface AppsExplorerProps {
   stats: StatsData;
+  todayByApp?: Record<string, number>;
   onSelectApp: (app: AppStats) => void;
 }
 
-export function AppsExplorer({ stats, onSelectApp }: AppsExplorerProps) {
+export function AppsExplorer({ stats, todayByApp = {}, onSelectApp }: AppsExplorerProps) {
   const [query, setQuery] = useState('');
   const [platformFilter, setPlatformFilter] = useState('ALL');
   const [sortBy, setSortBy] = useState<SortKey>('downloads');
@@ -282,8 +283,16 @@ export function AppsExplorer({ stats, onSelectApp }: AppsExplorerProps) {
                       <div className="font-mono text-2xl font-semibold leading-none tabular-nums text-[var(--text-primary)]">
                         {formatNumber(app.totalDownloads)}
                       </div>
-                      <div className="mt-1 text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
-                        downloads
+                      <div className="mt-1 flex items-center justify-end gap-1.5">
+                        {todayByApp[app.name] > 0 ? (
+                          <span className="rounded border border-emerald-500/25 bg-emerald-500/10 px-1 py-0.5 font-mono text-[9px] font-semibold tabular-nums text-emerald-700 dark:text-emerald-400">
+                            +{formatNumber(todayByApp[app.name])} today
+                          </span>
+                        ) : (
+                          <span className="text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
+                            downloads
+                          </span>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -401,7 +410,14 @@ export function AppsExplorer({ stats, onSelectApp }: AppsExplorerProps) {
                         {formatNumber(app.latestReleaseDownloads)}
                       </td>
                       <td className="px-4 py-3 text-right font-mono font-semibold tabular-nums text-[var(--text-primary)]">
-                        {formatNumber(app.totalDownloads)}
+                        <div className="inline-flex items-center justify-end gap-1.5">
+                          {todayByApp[app.name] > 0 ? (
+                            <span className="rounded border border-emerald-500/25 bg-emerald-500/10 px-1 py-0.5 font-mono text-[9px] font-semibold tabular-nums text-emerald-700 dark:text-emerald-400">
+                              +{formatNumber(todayByApp[app.name])}
+                            </span>
+                          ) : null}
+                          <span>{formatNumber(app.totalDownloads)}</span>
+                        </div>
                       </td>
                       <td className="px-4 py-3">
                         <div className="flex items-center gap-2">

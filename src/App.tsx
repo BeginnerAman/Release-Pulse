@@ -6,6 +6,7 @@ import { GrowthTrendChart } from './components/GrowthTrendChart';
 import { HeaderBar } from './components/HeaderBar';
 import { KpiRow } from './components/KpiRow';
 import { ErrorBanner, LoadingSkeleton } from './components/StatusViews';
+import { TodaysActivityCard } from './components/TodaysActivityCard';
 import { useStatsData } from './hooks/useStatsData';
 import { useTheme } from './hooks/useTheme';
 import { computeDeltas, formatExactTimestamp } from './lib/format';
@@ -13,10 +14,20 @@ import type { AppStats } from './types/stats';
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
-  const { stats, history, loading, error, reload } = useStatsData();
+  const { stats, history, activity, loading, error, reload } = useStatsData();
   const [selectedApp, setSelectedApp] = useState<AppStats | null>(null);
 
   const deltas = useMemo(() => computeDeltas(history), [history]);
+
+  const todayByApp = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const ev of activity?.today?.events ?? []) {
+      map[ev.app] = (map[ev.app] || 0) + ev.delta;
+    }
+    return map;
+  }, [activity]);
+
+  const todayDelta = activity?.today?.totalDelta ?? 0;
 
   return (
     <div className="bg-analytics-grid flex min-h-screen flex-col">
@@ -29,14 +40,23 @@ export default function App() {
 
         {stats ? (
           <>
-            <KpiRow stats={stats} deltas={deltas} />
+            <KpiRow stats={stats} deltas={deltas} todayDelta={todayDelta} />
+            <TodaysActivityCard
+              activity={activity}
+              apps={stats.apps}
+              onSelectApp={setSelectedApp}
+            />
             <GrowthTrendChart history={history} apps={stats.apps} theme={theme} />
             <BreakdownCharts
               stats={stats}
               theme={theme}
               onSelectApp={setSelectedApp}
             />
-            <AppsExplorer stats={stats} onSelectApp={setSelectedApp} />
+            <AppsExplorer
+              stats={stats}
+              todayByApp={todayByApp}
+              onSelectApp={setSelectedApp}
+            />
           </>
         ) : null}
       </main>

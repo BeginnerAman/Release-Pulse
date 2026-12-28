@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
-import type { HistoryData, StatsData } from '../types/stats';
+import type { DailyActivityData, HistoryData, StatsData } from '../types/stats';
 
 interface UseStatsDataResult {
   stats: StatsData | null;
   history: HistoryData | null;
+  activity: DailyActivityData | null;
   loading: boolean;
   error: string | null;
   reload: () => void;
@@ -12,6 +13,7 @@ interface UseStatsDataResult {
 export function useStatsData(): UseStatsDataResult {
   const [stats, setStats] = useState<StatsData | null>(null);
   const [history, setHistory] = useState<HistoryData | null>(null);
+  const [activity, setActivity] = useState<DailyActivityData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -30,9 +32,12 @@ export function useStatsData(): UseStatsDataResult {
       setError(null);
 
       try {
-        const [statsRes, historyRes] = await Promise.all([
+        const [statsRes, historyRes, activityRes] = await Promise.all([
           fetch(`${base}data/stats.json${cacheBust}`, { signal: controller.signal }),
           fetch(`${base}data/history.json${cacheBust}`, { signal: controller.signal }),
+          fetch(`${base}data/daily-activity.json${cacheBust}`, {
+            signal: controller.signal,
+          }),
         ]);
 
         if (!statsRes.ok) {
@@ -43,9 +48,13 @@ export function useStatsData(): UseStatsDataResult {
         const historyJson = historyRes.ok
           ? ((await historyRes.json()) as HistoryData)
           : null;
+        const activityJson = activityRes.ok
+          ? ((await activityRes.json()) as DailyActivityData)
+          : null;
 
         setStats(statsJson);
         setHistory(historyJson);
+        setActivity(activityJson);
       } catch (err) {
         if ((err as Error).name === 'AbortError') return;
         setError((err as Error).message || 'Unable to load analytics data.');
@@ -60,5 +69,5 @@ export function useStatsData(): UseStatsDataResult {
     return () => controller.abort();
   }, [attempt]);
 
-  return { stats, history, loading, error, reload };
+  return { stats, history, activity, loading, error, reload };
 }

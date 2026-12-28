@@ -11,6 +11,8 @@ const CONFIG_PATH = resolve(ROOT_DIR, 'config.json');
 const DATA_DIR = resolve(ROOT_DIR, 'public', 'data');
 const STATS_PATH = resolve(DATA_DIR, 'stats.json');
 const HISTORY_PATH = resolve(DATA_DIR, 'history.json');
+const ACTIVITY_PATH = resolve(DATA_DIR, 'daily-activity.json');
+const MAX_RECENT_DAYS = 90;
 
 const API_BASE = 'https://api.github.com';
 const API_VERSION = '2022-11-28';
@@ -362,6 +364,179 @@ function stripVolatileFields(stats) {
   return JSON.stringify(rest);
 }
 
+function getDateInTimeZone(isoString, timeZone = 'UTC') {
+  try {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).format(new Date(isoString));
+  } catch {
+    return isoString.slice(0, 10);
+  }
+}
+
+function buildCurrentAssetsMap(stats) {
+  const map = {};
+  for (const app of stats.apps) {
+    for (const rel of app.releases) {
+      for (const asset of rel.assets) {
+        map[String(asset.id)] = asset.downloadCount;
+      }
+    }
+  }
+  return map;
+}
+
+function computeActivityDay(dateKey, stats, baselineAssets) {
+  const events = [];
+  const appsSet = new Set();
+  let totalDelta = 0;
+
+  for (const app of stats.apps) {
+    for (const rel of app.releases) {
+      for (const asset of rel.assets) {
+        const key = String(asset.id);
+        const baselineCount = Object.prototype.hasOwnProperty.call(baselineAssets, key)
+          ? baselineAssets[key]
+          : 0;
+        const delta = asset.downloadCount - baselineCount;
+        if (delta > 0) {
+          totalDelta += delta;
+          appsSet.add(app.name);
+          events.push({
+            assetId: asset.id,
+            app: app.name,
+            displayName: app.displayName,
+            tagName: rel.tagName,
+            assetName: asset.name,
+            platform: asset.platform,
+            extension: asset.extension,
+            delta,
+            currentCount: asset.downloadCount,
+            downloadUrl: asset.downloadUrl,
+            releaseUrl: rel.htmlUrl,
+          });
+        }
+      }
+    }
+  }
+
+  events.sort(
+    (a, b) =>
+      b.delta - a.delta ||
+      a.displayName.localeCompare(b.displayName) ||
+      a.assetName.localeCompare(b.assetName)
+  );
+
+  return {
+    date: dateKey,
+    totalDelta,
+    appsCount: appsSet.size,
+    assetsCount: events.length,
+    events,
+  };
+}
+
+function updateDailyActivity(existingActivity, stats, timeZone, nowIso) {
+  const currentDate = getDateInTimeZone(nowIso, timeZone);
+  const currentAssets = buildCurrentAssetsMap(stats);
+
+  // First-ever initialization: start clean baseline from current counts.
+  if (!existingActivity || !existingActivity.baselineAssets || !existingActivity.baselineDate) {
+    const activity = {
+      owner: stats.owner,
+      timezone: timeZone,
+      updatedAt: nowIso,
+      baselineDate: currentDate,
+      baselineCapturedAt: nowIso,
+      baselineAssets: currentAssets,
+      lastAssets: currentAssets,
+      today: {
+        date: currentDate,
+        totalDelta: 0,
+        appsCount: 0,
+        assetsCount: 0,
+        events: [],
+      },
+      recentDays: [],
+    };
+    return { changed: true, activity };
+  }
+
+  const prevRecent = Array.isArray(existingActivity.recentDays)
+    ? existingActivity.recentDays
+    : [];
+
+  let baselineDate = existingActivity.baselineDate;
+  let baselineCapturedAt = existingActivity.baselineCapturedAt || nowIso;
+  let baselineAssets = existingActivity.baselineAssets;
+  let recentDays = prevRecent;
+
+  // Rollover when the configured timezone enters a new calendar day.
+  if (existingActivity.baselineDate !== currentDate) {
+    const finishedDay = existingActivity.today?.date
+      ? existingActivity.today
+      : {
+          date: existingActivity.baselineDate,
+          totalDelta: 0,
+          appsCount: 0,
+          assetsCount: 0,
+          events: [],
+        };
+
+    recentDays = [
+      finishedDay,
+      ...prevRecent.filter((day) => day.date !== finishedDay.date),
+    ]
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .slice(0, MAX_RECENT_DAYS);
+
+    // Seed the new day's baseline from the last seen counts so overnight downloads are never dropped.
+    baselineDate = currentDate;
+    baselineCapturedAt = nowIso;
+    baselineAssets = existingActivity.lastAssets || existingActivity.baselineAssets;
+  }
+
+  const today = computeActivityDay(currentDate, stats, baselineAssets);
+
+  const prevComparable = JSON.stringify({
+    timezone: existingActivity.timezone,
+    baselineDate: existingActivity.baselineDate,
+    baselineAssets: existingActivity.baselineAssets,
+    lastAssets: existingActivity.lastAssets,
+    today: existingActivity.today,
+    recentDays: prevRecent,
+  });
+
+  const nextComparable = JSON.stringify({
+    timezone: timeZone,
+    baselineDate,
+    baselineAssets,
+    lastAssets: currentAssets,
+    today,
+    recentDays,
+  });
+
+  const changed = prevComparable !== nextComparable;
+
+  return {
+    changed,
+    activity: {
+      owner: stats.owner,
+      timezone: timeZone,
+      updatedAt: changed ? nowIso : existingActivity.updatedAt || nowIso,
+      baselineDate,
+      baselineCapturedAt,
+      baselineAssets,
+      lastAssets: currentAssets,
+      today,
+      recentDays,
+    },
+  };
+}
+
 function updateHistory(existingHistory, stats, todayUtc) {
   const prevSnapshots = Array.isArray(existingHistory?.snapshots)
     ? existingHistory.snapshots
@@ -493,10 +668,11 @@ async function main() {
     console.log('[Release Pulse] stats.json unchanged (preserving existing generatedAt).');
   }
 
+  const effectiveStats = statsChanged ? nextStats : existingStats;
   const existingHistory = readJson(HISTORY_PATH);
   const { changed: historyChanged, history: nextHistory } = updateHistory(
     existingHistory,
-    statsChanged ? nextStats : existingStats,
+    effectiveStats,
     todayUtc
   );
 
@@ -506,15 +682,31 @@ async function main() {
     console.log(`[Release Pulse] history.json unchanged for ${todayUtc}.`);
   }
 
+  const timeZone = config.timezone || 'UTC';
+  const existingActivity = readJson(ACTIVITY_PATH);
+  const { changed: activityChanged, activity: nextActivity } = updateDailyActivity(
+    existingActivity,
+    effectiveStats,
+    timeZone,
+    nowIso
+  );
+
+  if (activityChanged) {
+    writeJson(ACTIVITY_PATH, nextActivity);
+  } else {
+    console.log(`[Release Pulse] daily-activity.json unchanged for ${nextActivity.today.date} (${timeZone}).`);
+  }
+
   const elapsedSec = ((Date.now() - startTime) / 1000).toFixed(2);
   console.log('\n--- Sync Summary ---');
   console.log(`Apps with releases : ${apps.length}`);
   console.log(`Total releases     : ${totalReleases}`);
   console.log(`Total assets       : ${totalAssets}`);
   console.log(`Total downloads    : ${totalDownloads.toLocaleString('en-US')}`);
+  console.log(`Today (${timeZone})       : +${nextActivity.today.totalDelta} (${nextActivity.today.assetsCount} asset(s) across ${nextActivity.today.appsCount} app(s))`);
   console.log(`Platforms          : ${JSON.stringify(nextStats.totals.platformBreakdown)}`);
   console.log(`History snapshots  : ${nextHistory.snapshots.length} (latest: ${todayUtc})`);
-  console.log(`Files written      : stats=${statsChanged ? 'YES' : 'NO'}, history=${historyChanged ? 'YES' : 'NO'}`);
+  console.log(`Files written      : stats=${statsChanged ? 'YES' : 'NO'}, history=${historyChanged ? 'YES' : 'NO'}, activity=${activityChanged ? 'YES' : 'NO'}`);
   if (lastRateMeta?.rateRemaining) {
     console.log(`API rate remaining : ${lastRateMeta.rateRemaining}/${lastRateMeta.rateLimit}`);
   }

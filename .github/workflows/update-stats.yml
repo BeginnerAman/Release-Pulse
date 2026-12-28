@@ -46,11 +46,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet public/data/stats.json public/data/history.json; then
-            echo "No changes in stats.json or history.json — skipping commit."
+          if git diff --quiet public/data/stats.json public/data/history.json public/data/daily-activity.json && [ -z "$(git ls-files --others --exclude-standard public/data/)" ]; then
+            echo "No changes in data files - skipping commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git add public/data/stats.json public/data/history.json
+            git add public/data/stats.json public/data/history.json public/data/daily-activity.json
             git commit -m "chore(data): update release stats [skip ci]"
             git push origin HEAD:main
             echo "changed=true" >> "$GITHUB_OUTPUT"

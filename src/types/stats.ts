@@ -99,3 +99,35 @@ export interface DeltaSummary {
   delta24h: number | null;
   delta7d: number | null;
 }
+
+export interface ActivityEvent {
+  assetId: number;
+  app: string;
+  displayName: string;
+  tagName: string;
+  assetName: string;
+  platform: string;
+  extension: string;
+  delta: number;
+  currentCount: number;
+  downloadUrl: string;
+  releaseUrl: string;
+}
+
+export interface DailyActivityDay {
+  date: string;
+  totalDelta: number;
+  appsCount: number;
+  assetsCount: number;
+  events: ActivityEvent[];
+}
+
+export interface DailyActivityData {
+  owner: string;
+  timezone: string;
+  updatedAt: string;
+  baselineDate: string;
+  baselineCapturedAt: string;
+  today: DailyActivityDay;
+  recentDays: DailyActivityDay[];
+}
