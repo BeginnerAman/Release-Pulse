@@ -9,7 +9,7 @@
   "includeArchived": false,
   "includeDrafts": false,
   "includePrereleases": true,
-  "includeZeroAssetReleases": true,
+  "includeZeroAssetReleases": false,
   "excludeRepos": [
     "Release-Pulse"
   ],
