@@ -1,6 +1,6 @@
 {
   "owner": "BeginnerAman",
-  "updatedAt": "2026-12-28T17:59:44.490Z",
+  "updatedAt": "2026-12-29T05:39:00.794Z",
   "snapshots": [
     {
       "date": "2026-12-28",
@@ -11,6 +11,28 @@
         "ADrop": 128,
         "ADropX": 42,
         "AirDeck": 273,
+        "LanDropX": 2,
+        "LumePDF": 51,
+        "LumeRead": 16,
+        "LumeTime": 28,
+        "PixelPress": 5,
+        "RenameSense": 4,
+        "shayariverse-x": 188,
+        "smart-file-sync": 39,
+        "squadping": 11,
+        "StorageOrganizer": 33,
+        "VastraFlow": 5
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "totalDownloads": 826,
+      "totalApps": 14,
+      "totalReleases": 105,
+      "apps": {
+        "ADrop": 128,
+        "ADropX": 42,
+        "AirDeck": 274,
         "LanDropX": 2,
         "LumePDF": 51,
         "LumeRead": 16,

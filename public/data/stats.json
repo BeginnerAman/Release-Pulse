@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-28T17:59:44.490Z",
+  "generatedAt": "2026-12-29T05:39:00.794Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 825,
+    "totalDownloads": 826,
     "totalApps": 14,
     "totalReleases": 105,
     "totalAssets": 193,
     "totalSizeBytes": 1466359329,
     "platformBreakdown": {
-      "Archive": 352,
+      "Archive": 353,
       "Android": 328,
       "Windows": 145
     },
     "extensionBreakdown": {
-      ".zip": 352,
+      ".zip": 353,
       ".apk": 327,
       ".exe": 145,
       ".aab": 1
@@ -63,13 +63,13 @@
       "latestReleaseName": "AirDeck Pro v3.0.0: Wireless Hardware Companion Bridge",
       "latestReleaseDate": "2026-10-06T11:35:34Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-      "latestReleaseDownloads": 273,
+      "latestReleaseDownloads": 274,
       "totalReleases": 1,
       "totalAssets": 1,
       "totalSizeBytes": 48637581,
-      "totalDownloads": 273,
+      "totalDownloads": 274,
       "platformBreakdown": {
-        "Archive": 273
+        "Archive": 274
       },
       "releases": [
         {
@@ -81,11 +81,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-          "totalDownloads": 273,
+          "totalDownloads": 274,
           "assetCount": 1,
           "totalSizeBytes": 48637581,
           "platformBreakdown": {
-            "Archive": 273
+            "Archive": 274
           },
           "assets": [
             {
@@ -94,7 +94,7 @@
               "platform": "Archive",
               "extension": ".zip",
               "sizeBytes": 48637581,
-              "downloadCount": 273,
+              "downloadCount": 274,
               "sharePercent": 100,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
