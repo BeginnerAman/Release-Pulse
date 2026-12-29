@@ -1,6 +1,6 @@
 {
   "owner": "BeginnerAman",
-  "updatedAt": "2026-12-29T14:25:22.705Z",
+  "updatedAt": "2026-12-29T22:59:22.188Z",
   "snapshots": [
     {
       "date": "2026-12-28",
@@ -26,13 +26,14 @@
     },
     {
       "date": "2026-12-29",
-      "totalDownloads": 828,
-      "totalApps": 14,
-      "totalReleases": 105,
+      "totalDownloads": 836,
+      "totalApps": 15,
+      "totalReleases": 108,
       "apps": {
         "ADrop": 128,
         "ADropX": 42,
         "AirDeck": 275,
+        "AMed-Clinic-Diary": 8,
         "LanDropX": 2,
         "LumePDF": 51,
         "LumeRead": 16,

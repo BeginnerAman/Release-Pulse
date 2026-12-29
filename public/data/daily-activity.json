@@ -1,7 +1,7 @@
 {
   "owner": "BeginnerAman",
   "timezone": "UTC",
-  "updatedAt": "2026-12-29T14:25:22.705Z",
+  "updatedAt": "2026-12-29T22:59:22.188Z",
   "baselineDate": "2026-12-29",
   "baselineCapturedAt": "2026-12-29T05:39:00.794Z",
   "baselineAssets": {
@@ -392,13 +392,19 @@
     "915803504": 1,
     "915803506": 3,
     "927771282": 4,
-    "927771284": 0
+    "927771284": 0,
+    "965914336": 1,
+    "965914338": 1,
+    "966003994": 2,
+    "966003997": 1,
+    "966519967": 2,
+    "966519968": 1
   },
   "today": {
     "date": "2026-12-29",
-    "totalDelta": 3,
-    "appsCount": 2,
-    "assetsCount": 2,
+    "totalDelta": 11,
+    "appsCount": 3,
+    "assetsCount": 8,
     "events": [
       {
         "assetId": 615342493,
@@ -412,6 +418,84 @@
         "currentCount": 275,
         "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
         "releaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0"
+      },
+      {
+        "assetId": 966003994,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.0.0",
+        "assetName": "AMed-v1.0.0.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 2,
+        "currentCount": 2,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0/AMed-v1.0.0.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0"
+      },
+      {
+        "assetId": 966519967,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.0.1",
+        "assetName": "AMed-v1.0.1.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 2,
+        "currentCount": 2,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.1/AMed-v1.0.1.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.1"
+      },
+      {
+        "assetId": 965914338,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.0.0-beta",
+        "assetName": "AMed-v1.0.0-beta-debug.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 1,
+        "currentCount": 1,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/AMed-v1.0.0-beta-debug.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0-beta"
+      },
+      {
+        "assetId": 966519968,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.0.1",
+        "assetName": "SHA256SUMS.txt",
+        "platform": "Other",
+        "extension": ".txt",
+        "delta": 1,
+        "currentCount": 1,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.1/SHA256SUMS.txt",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.1"
+      },
+      {
+        "assetId": 966003997,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.0.0",
+        "assetName": "SHA256SUMS.txt",
+        "platform": "Other",
+        "extension": ".txt",
+        "delta": 1,
+        "currentCount": 1,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0/SHA256SUMS.txt",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0"
+      },
+      {
+        "assetId": 965914336,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.0.0-beta",
+        "assetName": "SHA256SUMS.txt",
+        "platform": "Other",
+        "extension": ".txt",
+        "delta": 1,
+        "currentCount": 1,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/SHA256SUMS.txt",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0-beta"
       },
       {
         "assetId": 809187352,
