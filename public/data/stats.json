@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-29T05:39:00.794Z",
+  "generatedAt": "2026-12-29T14:25:22.705Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 826,
+    "totalDownloads": 828,
     "totalApps": 14,
     "totalReleases": 105,
     "totalAssets": 193,
     "totalSizeBytes": 1466359329,
     "platformBreakdown": {
-      "Archive": 353,
-      "Android": 328,
+      "Archive": 354,
+      "Android": 329,
       "Windows": 145
     },
     "extensionBreakdown": {
-      ".zip": 353,
-      ".apk": 327,
+      ".zip": 354,
+      ".apk": 328,
       ".exe": 145,
       ".aab": 1
     }
@@ -63,13 +63,13 @@
       "latestReleaseName": "AirDeck Pro v3.0.0: Wireless Hardware Companion Bridge",
       "latestReleaseDate": "2026-10-06T11:35:34Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-      "latestReleaseDownloads": 274,
+      "latestReleaseDownloads": 275,
       "totalReleases": 1,
       "totalAssets": 1,
       "totalSizeBytes": 48637581,
-      "totalDownloads": 274,
+      "totalDownloads": 275,
       "platformBreakdown": {
-        "Archive": 274
+        "Archive": 275
       },
       "releases": [
         {
@@ -81,11 +81,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-          "totalDownloads": 274,
+          "totalDownloads": 275,
           "assetCount": 1,
           "totalSizeBytes": 48637581,
           "platformBreakdown": {
-            "Archive": 274
+            "Archive": 275
           },
           "assets": [
             {
@@ -94,7 +94,7 @@
               "platform": "Archive",
               "extension": ".zip",
               "sizeBytes": 48637581,
-              "downloadCount": 274,
+              "downloadCount": 275,
               "sharePercent": 100,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
@@ -4616,13 +4616,13 @@
       "latestReleaseName": "SquadPing Latest Release APK",
       "latestReleaseDate": "2026-11-28T17:41:15Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-      "latestReleaseDownloads": 10,
+      "latestReleaseDownloads": 11,
       "totalReleases": 2,
       "totalAssets": 2,
       "totalSizeBytes": 19697689,
-      "totalDownloads": 11,
+      "totalDownloads": 12,
       "platformBreakdown": {
-        "Android": 11
+        "Android": 12
       },
       "releases": [
         {
@@ -4634,11 +4634,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-          "totalDownloads": 10,
+          "totalDownloads": 11,
           "assetCount": 1,
           "totalSizeBytes": 2331580,
           "platformBreakdown": {
-            "Android": 10
+            "Android": 11
           },
           "assets": [
             {
@@ -4647,7 +4647,7 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 2331580,
-              "downloadCount": 10,
+              "downloadCount": 11,
               "sharePercent": 100,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest/SquadPing.apk",

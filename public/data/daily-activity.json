@@ -1,7 +1,7 @@
 {
   "owner": "BeginnerAman",
   "timezone": "UTC",
-  "updatedAt": "2026-12-29T05:39:00.794Z",
+  "updatedAt": "2026-12-29T14:25:22.705Z",
   "baselineDate": "2026-12-29",
   "baselineCapturedAt": "2026-12-29T05:39:00.794Z",
   "baselineAssets": {
@@ -208,7 +208,7 @@
     "546672311": 24,
     "589915169": 12,
     "589918242": 7,
-    "615342493": 274,
+    "615342493": 275,
     "615956550": 20,
     "616053349": 13,
     "664843656": 5,
@@ -378,7 +378,7 @@
     "805310904": 1,
     "808987221": 1,
     "808987223": 2,
-    "809187352": 10,
+    "809187352": 11,
     "909305975": 1,
     "909305976": 1,
     "915317147": 1,
@@ -396,9 +396,9 @@
   },
   "today": {
     "date": "2026-12-29",
-    "totalDelta": 1,
-    "appsCount": 1,
-    "assetsCount": 1,
+    "totalDelta": 3,
+    "appsCount": 2,
+    "assetsCount": 2,
     "events": [
       {
         "assetId": 615342493,
@@ -408,10 +408,23 @@
         "assetName": "AirDeck-v3.0.0-windows-x64.zip",
         "platform": "Archive",
         "extension": ".zip",
-        "delta": 1,
-        "currentCount": 274,
+        "delta": 2,
+        "currentCount": 275,
         "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
         "releaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0"
+      },
+      {
+        "assetId": 809187352,
+        "app": "squadping",
+        "displayName": "squadping",
+        "tagName": "latest",
+        "assetName": "SquadPing.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 1,
+        "currentCount": 11,
+        "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest/SquadPing.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest"
       }
     ]
   },
