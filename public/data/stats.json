@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-29T22:59:22.188Z",
+  "generatedAt": "2026-12-30T04:38:55.112Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 836,
+    "totalDownloads": 842,
     "totalApps": 15,
-    "totalReleases": 108,
-    "totalAssets": 199,
-    "totalSizeBytes": 1483831387,
+    "totalReleases": 111,
+    "totalAssets": 205,
+    "totalSizeBytes": 1489722330,
     "platformBreakdown": {
       "Archive": 354,
-      "Android": 334,
+      "Android": 338,
       "Windows": 145,
-      "Other": 3
+      "Other": 5
     },
     "extensionBreakdown": {
       ".zip": 354,
-      ".apk": 333,
+      ".apk": 337,
       ".exe": 145,
-      ".txt": 3,
+      ".txt": 5,
       ".aab": 1
     }
   },
@@ -4586,112 +4586,6 @@
       ]
     },
     {
-      "name": "squadping",
-      "fullName": "BeginnerAman/squadping",
-      "displayName": "squadping",
-      "description": "Zero-network Android walkie-talkie, offline group chat, and precision squad radar over BLE and Wi-Fi Direct.",
-      "url": "https://github.com/BeginnerAman/squadping",
-      "homepage": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "bluetooth-low-energy",
-        "gps-radar",
-        "jetpack-compose",
-        "kotlin",
-        "mesh-networking",
-        "nearby-connections",
-        "offline-first",
-        "p2p",
-        "walkie-talkie"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "isPrivate": false,
-      "category": null,
-      "icon": null,
-      "pinned": false,
-      "order": null,
-      "pushedAt": "2026-11-29T17:11:06Z",
-      "latestVersion": "latest",
-      "latestReleaseName": "SquadPing Latest Release APK",
-      "latestReleaseDate": "2026-11-28T17:41:15Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-      "latestReleaseDownloads": 11,
-      "totalReleases": 2,
-      "totalAssets": 2,
-      "totalSizeBytes": 19697689,
-      "totalDownloads": 12,
-      "platformBreakdown": {
-        "Android": 12
-      },
-      "releases": [
-        {
-          "id": 461739027,
-          "tagName": "latest",
-          "name": "SquadPing Latest Release APK",
-          "publishedAt": "2026-11-28T17:41:15Z",
-          "createdAt": "2026-11-28T17:35:41Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-          "totalDownloads": 11,
-          "assetCount": 1,
-          "totalSizeBytes": 2331580,
-          "platformBreakdown": {
-            "Android": 11
-          },
-          "assets": [
-            {
-              "id": 809187352,
-              "name": "SquadPing.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2331580,
-              "downloadCount": 11,
-              "sharePercent": 100,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest/SquadPing.apk",
-              "createdAt": "2026-11-29T17:14:15Z",
-              "updatedAt": "2026-11-29T17:14:15Z"
-            }
-          ]
-        },
-        {
-          "id": 461633677,
-          "tagName": "latest-debug",
-          "name": "SquadPing Latest Debug APK",
-          "publishedAt": "2026-11-28T14:55:55Z",
-          "createdAt": "2026-11-28T14:49:50Z",
-          "prerelease": true,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest-debug",
-          "totalDownloads": 1,
-          "assetCount": 1,
-          "totalSizeBytes": 17366109,
-          "platformBreakdown": {
-            "Android": 1
-          },
-          "assets": [
-            {
-              "id": 805310904,
-              "name": "SquadPing-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 17366109,
-              "downloadCount": 1,
-              "sharePercent": 100,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest-debug/SquadPing-debug.apk",
-              "createdAt": "2026-11-28T17:02:59Z",
-              "updatedAt": "2026-11-28T17:03:00Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "AMed-Clinic-Diary",
       "fullName": "BeginnerAman/AMed-Clinic-Diary",
       "displayName": "AMed-Clinic-Diary",
@@ -4708,21 +4602,156 @@
       "icon": null,
       "pinned": false,
       "order": null,
-      "pushedAt": "2026-12-29T17:39:39Z",
-      "latestVersion": "v1.0.1",
-      "latestReleaseName": "AMed v1.0.1",
-      "latestReleaseDate": "2026-12-29T17:38:43Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.1",
-      "latestReleaseDownloads": 3,
-      "totalReleases": 3,
-      "totalAssets": 6,
-      "totalSizeBytes": 17472058,
-      "totalDownloads": 8,
+      "pushedAt": "2026-12-30T04:29:32Z",
+      "latestVersion": "v1.0.4",
+      "latestReleaseName": "AMed v1.0.4",
+      "latestReleaseDate": "2026-12-30T04:28:38Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.4",
+      "latestReleaseDownloads": 0,
+      "totalReleases": 6,
+      "totalAssets": 12,
+      "totalSizeBytes": 23363001,
+      "totalDownloads": 14,
       "platformBreakdown": {
-        "Android": 5,
-        "Other": 3
+        "Android": 9,
+        "Other": 5
       },
       "releases": [
+        {
+          "id": 503423163,
+          "tagName": "v1.0.4",
+          "name": "AMed v1.0.4",
+          "publishedAt": "2026-12-30T04:28:38Z",
+          "createdAt": "2026-12-30T04:24:11Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.4",
+          "totalDownloads": 0,
+          "assetCount": 2,
+          "totalSizeBytes": 1980031,
+          "platformBreakdown": {
+            "Android": 0,
+            "Other": 0
+          },
+          "assets": [
+            {
+              "id": 969389164,
+              "name": "AMed-v1.0.4.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1979857,
+              "downloadCount": 0,
+              "sharePercent": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.4/AMed-v1.0.4.apk",
+              "createdAt": "2026-12-30T04:28:37Z",
+              "updatedAt": "2026-12-30T04:28:37Z"
+            },
+            {
+              "id": 969389169,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 0,
+              "sharePercent": 0,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.4/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T04:28:37Z",
+              "updatedAt": "2026-12-30T04:28:37Z"
+            }
+          ]
+        },
+        {
+          "id": 503408525,
+          "tagName": "v1.0.3",
+          "name": "AMed v1.0.3",
+          "publishedAt": "2026-12-30T04:11:01Z",
+          "createdAt": "2026-12-30T04:07:04Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.3",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1963650,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969313342,
+              "name": "AMed-v1.0.3.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1963476,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.3/AMed-v1.0.3.apk",
+              "createdAt": "2026-12-30T04:11:00Z",
+              "updatedAt": "2026-12-30T04:11:00Z"
+            },
+            {
+              "id": 969313345,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.3/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T04:11:00Z",
+              "updatedAt": "2026-12-30T04:11:00Z"
+            }
+          ]
+        },
+        {
+          "id": 503392874,
+          "tagName": "v1.0.2",
+          "name": "AMed v1.0.2",
+          "publishedAt": "2026-12-30T03:51:40Z",
+          "createdAt": "2026-12-30T03:47:36Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.2",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1947262,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969234876,
+              "name": "AMed-v1.0.2.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1947088,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.2/AMed-v1.0.2.apk",
+              "createdAt": "2026-12-30T03:51:35Z",
+              "updatedAt": "2026-12-30T03:51:40Z"
+            },
+            {
+              "id": 969234879,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.2/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T03:51:35Z",
+              "updatedAt": "2026-12-30T03:51:36Z"
+            }
+          ]
+        },
         {
           "id": 502773691,
           "tagName": "v1.0.1",
@@ -4855,6 +4884,112 @@
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/SHA256SUMS.txt",
               "createdAt": "2026-12-29T15:36:28Z",
               "updatedAt": "2026-12-29T15:36:29Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "squadping",
+      "fullName": "BeginnerAman/squadping",
+      "displayName": "squadping",
+      "description": "Zero-network Android walkie-talkie, offline group chat, and precision squad radar over BLE and Wi-Fi Direct.",
+      "url": "https://github.com/BeginnerAman/squadping",
+      "homepage": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "bluetooth-low-energy",
+        "gps-radar",
+        "jetpack-compose",
+        "kotlin",
+        "mesh-networking",
+        "nearby-connections",
+        "offline-first",
+        "p2p",
+        "walkie-talkie"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2026-11-29T17:11:06Z",
+      "latestVersion": "latest",
+      "latestReleaseName": "SquadPing Latest Release APK",
+      "latestReleaseDate": "2026-11-28T17:41:15Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
+      "latestReleaseDownloads": 11,
+      "totalReleases": 2,
+      "totalAssets": 2,
+      "totalSizeBytes": 19697689,
+      "totalDownloads": 12,
+      "platformBreakdown": {
+        "Android": 12
+      },
+      "releases": [
+        {
+          "id": 461739027,
+          "tagName": "latest",
+          "name": "SquadPing Latest Release APK",
+          "publishedAt": "2026-11-28T17:41:15Z",
+          "createdAt": "2026-11-28T17:35:41Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
+          "totalDownloads": 11,
+          "assetCount": 1,
+          "totalSizeBytes": 2331580,
+          "platformBreakdown": {
+            "Android": 11
+          },
+          "assets": [
+            {
+              "id": 809187352,
+              "name": "SquadPing.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2331580,
+              "downloadCount": 11,
+              "sharePercent": 100,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest/SquadPing.apk",
+              "createdAt": "2026-11-29T17:14:15Z",
+              "updatedAt": "2026-11-29T17:14:15Z"
+            }
+          ]
+        },
+        {
+          "id": 461633677,
+          "tagName": "latest-debug",
+          "name": "SquadPing Latest Debug APK",
+          "publishedAt": "2026-11-28T14:55:55Z",
+          "createdAt": "2026-11-28T14:49:50Z",
+          "prerelease": true,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest-debug",
+          "totalDownloads": 1,
+          "assetCount": 1,
+          "totalSizeBytes": 17366109,
+          "platformBreakdown": {
+            "Android": 1
+          },
+          "assets": [
+            {
+              "id": 805310904,
+              "name": "SquadPing-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 17366109,
+              "downloadCount": 1,
+              "sharePercent": 100,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest-debug/SquadPing-debug.apk",
+              "createdAt": "2026-11-28T17:02:59Z",
+              "updatedAt": "2026-11-28T17:03:00Z"
             }
           ]
         }
