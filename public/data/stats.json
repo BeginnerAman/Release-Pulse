@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-30T04:38:55.112Z",
+  "generatedAt": "2026-12-30T13:32:00.940Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 842,
+    "totalDownloads": 877,
     "totalApps": 15,
-    "totalReleases": 111,
-    "totalAssets": 205,
-    "totalSizeBytes": 1489722330,
+    "totalReleases": 121,
+    "totalAssets": 225,
+    "totalSizeBytes": 1509753162,
     "platformBreakdown": {
-      "Archive": 354,
-      "Android": 338,
+      "Android": 360,
+      "Archive": 356,
       "Windows": 145,
-      "Other": 5
+      "Other": 16
     },
     "extensionBreakdown": {
-      ".zip": 354,
-      ".apk": 337,
+      ".apk": 359,
+      ".zip": 356,
       ".exe": 145,
-      ".txt": 5,
+      ".txt": 16,
       ".aab": 1
     }
   },
@@ -65,13 +65,13 @@
       "latestReleaseName": "AirDeck Pro v3.0.0: Wireless Hardware Companion Bridge",
       "latestReleaseDate": "2026-10-06T11:35:34Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-      "latestReleaseDownloads": 275,
+      "latestReleaseDownloads": 277,
       "totalReleases": 1,
       "totalAssets": 1,
       "totalSizeBytes": 48637581,
-      "totalDownloads": 275,
+      "totalDownloads": 277,
       "platformBreakdown": {
-        "Archive": 275
+        "Archive": 277
       },
       "releases": [
         {
@@ -83,11 +83,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-          "totalDownloads": 275,
+          "totalDownloads": 277,
           "assetCount": 1,
           "totalSizeBytes": 48637581,
           "platformBreakdown": {
-            "Archive": 275
+            "Archive": 277
           },
           "assets": [
             {
@@ -96,7 +96,7 @@
               "platform": "Archive",
               "extension": ".zip",
               "sizeBytes": 48637581,
-              "downloadCount": 275,
+              "downloadCount": 277,
               "sharePercent": 100,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
@@ -2969,6 +2969,760 @@
       ]
     },
     {
+      "name": "AMed-Clinic-Diary",
+      "fullName": "BeginnerAman/AMed-Clinic-Diary",
+      "displayName": "AMed-Clinic-Diary",
+      "description": "AMed - Clinic Diary: Offline-first Native Android clinic register for local Indian clinics",
+      "url": "https://github.com/BeginnerAman/AMed-Clinic-Diary",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2026-12-30T09:36:13Z",
+      "latestVersion": "v1.1.3",
+      "latestReleaseName": "AMed v1.1.3",
+      "latestReleaseDate": "2026-12-30T09:35:25Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.3",
+      "latestReleaseDownloads": 3,
+      "totalReleases": 16,
+      "totalAssets": 32,
+      "totalSizeBytes": 43393833,
+      "totalDownloads": 47,
+      "platformBreakdown": {
+        "Android": 31,
+        "Other": 16
+      },
+      "releases": [
+        {
+          "id": 503704885,
+          "tagName": "v1.1.3",
+          "name": "AMed v1.1.3",
+          "publishedAt": "2026-12-30T09:35:25Z",
+          "createdAt": "2026-12-30T09:30:36Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.3",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 2013636,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 970739265,
+              "name": "AMed-v1.1.3.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2013462,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.3/AMed-v1.1.3.apk",
+              "createdAt": "2026-12-30T09:35:23Z",
+              "updatedAt": "2026-12-30T09:35:24Z"
+            },
+            {
+              "id": 970739268,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.3/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T09:35:23Z",
+              "updatedAt": "2026-12-30T09:35:24Z"
+            }
+          ]
+        },
+        {
+          "id": 503684386,
+          "tagName": "v1.1.2",
+          "name": "AMed v1.1.2",
+          "publishedAt": "2026-12-30T09:17:13Z",
+          "createdAt": "2026-12-30T09:13:05Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.2",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 2013637,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 970653457,
+              "name": "AMed-v1.1.2.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2013463,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.2/AMed-v1.1.2.apk",
+              "createdAt": "2026-12-30T09:17:08Z",
+              "updatedAt": "2026-12-30T09:17:12Z"
+            },
+            {
+              "id": 970653461,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.2/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T09:17:08Z",
+              "updatedAt": "2026-12-30T09:17:09Z"
+            }
+          ]
+        },
+        {
+          "id": 503655538,
+          "tagName": "v1.1.1",
+          "name": "AMed v1.1.1",
+          "publishedAt": "2026-12-30T08:50:14Z",
+          "createdAt": "2026-12-30T08:45:57Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.1",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 2013644,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 970527667,
+              "name": "AMed-v1.1.1.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2013470,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.1/AMed-v1.1.1.apk",
+              "createdAt": "2026-12-30T08:50:13Z",
+              "updatedAt": "2026-12-30T08:50:14Z"
+            },
+            {
+              "id": 970527664,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.1/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T08:50:13Z",
+              "updatedAt": "2026-12-30T08:50:13Z"
+            }
+          ]
+        },
+        {
+          "id": 503634955,
+          "tagName": "v1.1.0",
+          "name": "AMed v1.1.0",
+          "publishedAt": "2026-12-30T08:30:22Z",
+          "createdAt": "2026-12-30T08:26:55Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 2012170,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 970435284,
+              "name": "AMed-v1.1.0.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2011996,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.0/AMed-v1.1.0.apk",
+              "createdAt": "2026-12-30T08:30:21Z",
+              "updatedAt": "2026-12-30T08:30:21Z"
+            },
+            {
+              "id": 970435283,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.0/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T08:30:21Z",
+              "updatedAt": "2026-12-30T08:30:21Z"
+            }
+          ]
+        },
+        {
+          "id": 503619076,
+          "tagName": "v1.0.10",
+          "name": "AMed v1.0.10",
+          "publishedAt": "2026-12-30T08:14:58Z",
+          "createdAt": "2026-12-30T08:10:19Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.10",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 2012178,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 970364556,
+              "name": "AMed-v1.0.10.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2012004,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.10/AMed-v1.0.10.apk",
+              "createdAt": "2026-12-30T08:14:54Z",
+              "updatedAt": "2026-12-30T08:14:58Z"
+            },
+            {
+              "id": 970364555,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.10/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T08:14:54Z",
+              "updatedAt": "2026-12-30T08:14:54Z"
+            }
+          ]
+        },
+        {
+          "id": 503517438,
+          "tagName": "v1.0.9",
+          "name": "AMed v1.0.9",
+          "publishedAt": "2026-12-30T06:26:22Z",
+          "createdAt": "2026-12-30T06:22:07Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.9",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1996405,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969865887,
+              "name": "AMed-v1.0.9.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1996231,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.9/AMed-v1.0.9.apk",
+              "createdAt": "2026-12-30T06:26:21Z",
+              "updatedAt": "2026-12-30T06:26:22Z"
+            },
+            {
+              "id": 969865888,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.9/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T06:26:21Z",
+              "updatedAt": "2026-12-30T06:26:21Z"
+            }
+          ]
+        },
+        {
+          "id": 503505280,
+          "tagName": "v1.0.8",
+          "name": "AMed v1.0.8",
+          "publishedAt": "2026-12-30T06:11:58Z",
+          "createdAt": "2026-12-30T06:06:48Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.8",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1996406,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969804725,
+              "name": "AMed-v1.0.8.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1996232,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.8/AMed-v1.0.8.apk",
+              "createdAt": "2026-12-30T06:11:57Z",
+              "updatedAt": "2026-12-30T06:11:58Z"
+            },
+            {
+              "id": 969804729,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.8/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T06:11:57Z",
+              "updatedAt": "2026-12-30T06:11:58Z"
+            }
+          ]
+        },
+        {
+          "id": 503487497,
+          "tagName": "v1.0.7",
+          "name": "AMed v1.0.7",
+          "publishedAt": "2026-12-30T05:50:00Z",
+          "createdAt": "2026-12-30T05:45:52Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.7",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1996414,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969715100,
+              "name": "AMed-v1.0.7.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1996240,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.7/AMed-v1.0.7.apk",
+              "createdAt": "2026-12-30T05:49:59Z",
+              "updatedAt": "2026-12-30T05:50:00Z"
+            },
+            {
+              "id": 969715101,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.7/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T05:49:59Z",
+              "updatedAt": "2026-12-30T05:49:59Z"
+            }
+          ]
+        },
+        {
+          "id": 503466302,
+          "tagName": "v1.0.6",
+          "name": "AMed v1.0.6",
+          "publishedAt": "2026-12-30T05:23:35Z",
+          "createdAt": "2026-12-30T05:18:56Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.6",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1996399,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969610331,
+              "name": "AMed-v1.0.6.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1996225,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.6/AMed-v1.0.6.apk",
+              "createdAt": "2026-12-30T05:23:31Z",
+              "updatedAt": "2026-12-30T05:23:35Z"
+            },
+            {
+              "id": 969610324,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.6/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T05:23:31Z",
+              "updatedAt": "2026-12-30T05:23:31Z"
+            }
+          ]
+        },
+        {
+          "id": 503439372,
+          "tagName": "v1.0.5",
+          "name": "AMed v1.0.5",
+          "publishedAt": "2026-12-30T04:49:07Z",
+          "createdAt": "2026-12-30T04:43:36Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.5",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1979943,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969477935,
+              "name": "AMed-v1.0.5.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1979769,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.5/AMed-v1.0.5.apk",
+              "createdAt": "2026-12-30T04:49:06Z",
+              "updatedAt": "2026-12-30T04:49:07Z"
+            },
+            {
+              "id": 969477936,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.5/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T04:49:06Z",
+              "updatedAt": "2026-12-30T04:49:06Z"
+            }
+          ]
+        },
+        {
+          "id": 503423163,
+          "tagName": "v1.0.4",
+          "name": "AMed v1.0.4",
+          "publishedAt": "2026-12-30T04:28:38Z",
+          "createdAt": "2026-12-30T04:24:11Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.4",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1980031,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969389164,
+              "name": "AMed-v1.0.4.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1979857,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.4/AMed-v1.0.4.apk",
+              "createdAt": "2026-12-30T04:28:37Z",
+              "updatedAt": "2026-12-30T04:28:37Z"
+            },
+            {
+              "id": 969389169,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.4/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T04:28:37Z",
+              "updatedAt": "2026-12-30T04:28:37Z"
+            }
+          ]
+        },
+        {
+          "id": 503408525,
+          "tagName": "v1.0.3",
+          "name": "AMed v1.0.3",
+          "publishedAt": "2026-12-30T04:11:01Z",
+          "createdAt": "2026-12-30T04:07:04Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.3",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1963650,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969313342,
+              "name": "AMed-v1.0.3.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1963476,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.3/AMed-v1.0.3.apk",
+              "createdAt": "2026-12-30T04:11:00Z",
+              "updatedAt": "2026-12-30T04:11:00Z"
+            },
+            {
+              "id": 969313345,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.3/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T04:11:00Z",
+              "updatedAt": "2026-12-30T04:11:00Z"
+            }
+          ]
+        },
+        {
+          "id": 503392874,
+          "tagName": "v1.0.2",
+          "name": "AMed v1.0.2",
+          "publishedAt": "2026-12-30T03:51:40Z",
+          "createdAt": "2026-12-30T03:47:36Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.2",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1947262,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 969234876,
+              "name": "AMed-v1.0.2.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1947088,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.2/AMed-v1.0.2.apk",
+              "createdAt": "2026-12-30T03:51:35Z",
+              "updatedAt": "2026-12-30T03:51:40Z"
+            },
+            {
+              "id": 969234879,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.2/SHA256SUMS.txt",
+              "createdAt": "2026-12-30T03:51:35Z",
+              "updatedAt": "2026-12-30T03:51:36Z"
+            }
+          ]
+        },
+        {
+          "id": 502773691,
+          "tagName": "v1.0.1",
+          "name": "AMed v1.0.1",
+          "publishedAt": "2026-12-29T17:38:43Z",
+          "createdAt": "2026-12-29T17:34:39Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.1",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1947262,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 966519967,
+              "name": "AMed-v1.0.1.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1947088,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.1/AMed-v1.0.1.apk",
+              "createdAt": "2026-12-29T17:38:42Z",
+              "updatedAt": "2026-12-29T17:38:42Z"
+            },
+            {
+              "id": 966519968,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.1/SHA256SUMS.txt",
+              "createdAt": "2026-12-29T17:38:42Z",
+              "updatedAt": "2026-12-29T17:38:42Z"
+            }
+          ]
+        },
+        {
+          "id": 502631481,
+          "tagName": "v1.0.0",
+          "name": "AMed v1.0.0",
+          "publishedAt": "2026-12-29T15:53:46Z",
+          "createdAt": "2026-12-29T15:49:02Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 1947272,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 966003994,
+              "name": "AMed-v1.0.0.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 1947098,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0/AMed-v1.0.0.apk",
+              "createdAt": "2026-12-29T15:53:45Z",
+              "updatedAt": "2026-12-29T15:53:46Z"
+            },
+            {
+              "id": 966003997,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0/SHA256SUMS.txt",
+              "createdAt": "2026-12-29T15:53:45Z",
+              "updatedAt": "2026-12-29T15:53:45Z"
+            }
+          ]
+        },
+        {
+          "id": 502608360,
+          "tagName": "v1.0.0-beta",
+          "name": "AMed v1.0.0-beta (Test APK)",
+          "publishedAt": "2026-12-29T15:36:52Z",
+          "createdAt": "2026-12-29T15:34:03Z",
+          "prerelease": true,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0-beta",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 13577524,
+          "platformBreakdown": {
+            "Android": 1,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 965914338,
+              "name": "AMed-v1.0.0-beta-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 13577341,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/AMed-v1.0.0-beta-debug.apk",
+              "createdAt": "2026-12-29T15:36:28Z",
+              "updatedAt": "2026-12-29T15:36:51Z"
+            },
+            {
+              "id": 965914336,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 183,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/SHA256SUMS.txt",
+              "createdAt": "2026-12-29T15:36:28Z",
+              "updatedAt": "2026-12-29T15:36:29Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "ADropX",
       "fullName": "BeginnerAman/ADropX",
       "displayName": "ADropX",
@@ -4580,310 +5334,6 @@
               "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v0.1.1/LumeRead-release.apk",
               "createdAt": "2026-12-21T10:40:17Z",
               "updatedAt": "2026-12-21T10:40:18Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "AMed-Clinic-Diary",
-      "fullName": "BeginnerAman/AMed-Clinic-Diary",
-      "displayName": "AMed-Clinic-Diary",
-      "description": "AMed - Clinic Diary: Offline-first Native Android clinic register for local Indian clinics",
-      "url": "https://github.com/BeginnerAman/AMed-Clinic-Diary",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "isPrivate": false,
-      "category": null,
-      "icon": null,
-      "pinned": false,
-      "order": null,
-      "pushedAt": "2026-12-30T04:29:32Z",
-      "latestVersion": "v1.0.4",
-      "latestReleaseName": "AMed v1.0.4",
-      "latestReleaseDate": "2026-12-30T04:28:38Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.4",
-      "latestReleaseDownloads": 0,
-      "totalReleases": 6,
-      "totalAssets": 12,
-      "totalSizeBytes": 23363001,
-      "totalDownloads": 14,
-      "platformBreakdown": {
-        "Android": 9,
-        "Other": 5
-      },
-      "releases": [
-        {
-          "id": 503423163,
-          "tagName": "v1.0.4",
-          "name": "AMed v1.0.4",
-          "publishedAt": "2026-12-30T04:28:38Z",
-          "createdAt": "2026-12-30T04:24:11Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.4",
-          "totalDownloads": 0,
-          "assetCount": 2,
-          "totalSizeBytes": 1980031,
-          "platformBreakdown": {
-            "Android": 0,
-            "Other": 0
-          },
-          "assets": [
-            {
-              "id": 969389164,
-              "name": "AMed-v1.0.4.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 1979857,
-              "downloadCount": 0,
-              "sharePercent": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.4/AMed-v1.0.4.apk",
-              "createdAt": "2026-12-30T04:28:37Z",
-              "updatedAt": "2026-12-30T04:28:37Z"
-            },
-            {
-              "id": 969389169,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 174,
-              "downloadCount": 0,
-              "sharePercent": 0,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.4/SHA256SUMS.txt",
-              "createdAt": "2026-12-30T04:28:37Z",
-              "updatedAt": "2026-12-30T04:28:37Z"
-            }
-          ]
-        },
-        {
-          "id": 503408525,
-          "tagName": "v1.0.3",
-          "name": "AMed v1.0.3",
-          "publishedAt": "2026-12-30T04:11:01Z",
-          "createdAt": "2026-12-30T04:07:04Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.3",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 1963650,
-          "platformBreakdown": {
-            "Android": 2,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 969313342,
-              "name": "AMed-v1.0.3.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 1963476,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.3/AMed-v1.0.3.apk",
-              "createdAt": "2026-12-30T04:11:00Z",
-              "updatedAt": "2026-12-30T04:11:00Z"
-            },
-            {
-              "id": 969313345,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 174,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.3/SHA256SUMS.txt",
-              "createdAt": "2026-12-30T04:11:00Z",
-              "updatedAt": "2026-12-30T04:11:00Z"
-            }
-          ]
-        },
-        {
-          "id": 503392874,
-          "tagName": "v1.0.2",
-          "name": "AMed v1.0.2",
-          "publishedAt": "2026-12-30T03:51:40Z",
-          "createdAt": "2026-12-30T03:47:36Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.2",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 1947262,
-          "platformBreakdown": {
-            "Android": 2,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 969234876,
-              "name": "AMed-v1.0.2.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 1947088,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.2/AMed-v1.0.2.apk",
-              "createdAt": "2026-12-30T03:51:35Z",
-              "updatedAt": "2026-12-30T03:51:40Z"
-            },
-            {
-              "id": 969234879,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 174,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.2/SHA256SUMS.txt",
-              "createdAt": "2026-12-30T03:51:35Z",
-              "updatedAt": "2026-12-30T03:51:36Z"
-            }
-          ]
-        },
-        {
-          "id": 502773691,
-          "tagName": "v1.0.1",
-          "name": "AMed v1.0.1",
-          "publishedAt": "2026-12-29T17:38:43Z",
-          "createdAt": "2026-12-29T17:34:39Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.1",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 1947262,
-          "platformBreakdown": {
-            "Android": 2,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 966519967,
-              "name": "AMed-v1.0.1.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 1947088,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.1/AMed-v1.0.1.apk",
-              "createdAt": "2026-12-29T17:38:42Z",
-              "updatedAt": "2026-12-29T17:38:42Z"
-            },
-            {
-              "id": 966519968,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 174,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.1/SHA256SUMS.txt",
-              "createdAt": "2026-12-29T17:38:42Z",
-              "updatedAt": "2026-12-29T17:38:42Z"
-            }
-          ]
-        },
-        {
-          "id": 502631481,
-          "tagName": "v1.0.0",
-          "name": "AMed v1.0.0",
-          "publishedAt": "2026-12-29T15:53:46Z",
-          "createdAt": "2026-12-29T15:49:02Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 1947272,
-          "platformBreakdown": {
-            "Android": 2,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 966003994,
-              "name": "AMed-v1.0.0.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 1947098,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0/AMed-v1.0.0.apk",
-              "createdAt": "2026-12-29T15:53:45Z",
-              "updatedAt": "2026-12-29T15:53:46Z"
-            },
-            {
-              "id": 966003997,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 174,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0/SHA256SUMS.txt",
-              "createdAt": "2026-12-29T15:53:45Z",
-              "updatedAt": "2026-12-29T15:53:45Z"
-            }
-          ]
-        },
-        {
-          "id": 502608360,
-          "tagName": "v1.0.0-beta",
-          "name": "AMed v1.0.0-beta (Test APK)",
-          "publishedAt": "2026-12-29T15:36:52Z",
-          "createdAt": "2026-12-29T15:34:03Z",
-          "prerelease": true,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.0.0-beta",
-          "totalDownloads": 2,
-          "assetCount": 2,
-          "totalSizeBytes": 13577524,
-          "platformBreakdown": {
-            "Android": 1,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 965914338,
-              "name": "AMed-v1.0.0-beta-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 13577341,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/AMed-v1.0.0-beta-debug.apk",
-              "createdAt": "2026-12-29T15:36:28Z",
-              "updatedAt": "2026-12-29T15:36:51Z"
-            },
-            {
-              "id": 965914336,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 183,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/SHA256SUMS.txt",
-              "createdAt": "2026-12-29T15:36:28Z",
-              "updatedAt": "2026-12-29T15:36:29Z"
             }
           ]
         }
