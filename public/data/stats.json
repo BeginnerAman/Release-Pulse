@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-31T04:43:52.118Z",
+  "generatedAt": "2026-12-31T13:47:13.867Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 880,
+    "totalDownloads": 894,
     "totalApps": 15,
-    "totalReleases": 122,
-    "totalAssets": 227,
-    "totalSizeBytes": 1511763485,
+    "totalReleases": 125,
+    "totalAssets": 235,
+    "totalSizeBytes": 1534584325,
     "platformBreakdown": {
-      "Android": 361,
-      "Archive": 357,
+      "Android": 372,
+      "Archive": 358,
       "Windows": 145,
-      "Other": 17
+      "Other": 19
     },
     "extensionBreakdown": {
-      ".apk": 360,
-      ".zip": 357,
+      ".apk": 371,
+      ".zip": 358,
       ".exe": 145,
-      ".txt": 17,
+      ".txt": 19,
       ".aab": 1
     }
   },
@@ -65,13 +65,13 @@
       "latestReleaseName": "AirDeck Pro v3.0.0: Wireless Hardware Companion Bridge",
       "latestReleaseDate": "2026-10-06T11:35:34Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-      "latestReleaseDownloads": 278,
+      "latestReleaseDownloads": 279,
       "totalReleases": 1,
       "totalAssets": 1,
       "totalSizeBytes": 48637581,
-      "totalDownloads": 278,
+      "totalDownloads": 279,
       "platformBreakdown": {
-        "Archive": 278
+        "Archive": 279
       },
       "releases": [
         {
@@ -83,11 +83,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-          "totalDownloads": 278,
+          "totalDownloads": 279,
           "assetCount": 1,
           "totalSizeBytes": 48637581,
           "platformBreakdown": {
-            "Archive": 278
+            "Archive": 279
           },
           "assets": [
             {
@@ -96,7 +96,7 @@
               "platform": "Archive",
               "extension": ".zip",
               "sizeBytes": 48637581,
-              "downloadCount": 278,
+              "downloadCount": 279,
               "sharePercent": 100,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
@@ -2320,655 +2320,6 @@
       ]
     },
     {
-      "name": "LumePDF",
-      "fullName": "BeginnerAman/LumePDF",
-      "displayName": "LumePDF",
-      "description": "LumePDF - Ultra-lightweight Android PDF reader & organizer with Apple-style glass UI",
-      "url": "https://github.com/BeginnerAman/LumePDF",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "isPrivate": false,
-      "category": null,
-      "icon": null,
-      "pinned": false,
-      "order": null,
-      "pushedAt": "2026-11-26T11:38:22Z",
-      "latestVersion": "ks-v1.0.17",
-      "latestReleaseName": "LumePDF (Khushi Ji) ks-v1.0.17",
-      "latestReleaseDate": "2026-11-26T11:38:22Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/ks-v1.0.17",
-      "latestReleaseDownloads": 4,
-      "totalReleases": 14,
-      "totalAssets": 28,
-      "totalSizeBytes": 65882720,
-      "totalDownloads": 51,
-      "platformBreakdown": {
-        "Android": 51
-      },
-      "releases": [
-        {
-          "id": 459331615,
-          "tagName": "ks-v1.0.17",
-          "name": "LumePDF (Khushi Ji) ks-v1.0.17",
-          "publishedAt": "2026-11-26T11:38:22Z",
-          "createdAt": "2026-11-26T10:43:07Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/ks-v1.0.17",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4756225,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 795613209,
-              "name": "LumePDF.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 847178,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.17/LumePDF.apk",
-              "createdAt": "2026-11-26T11:38:20Z",
-              "updatedAt": "2026-11-26T11:38:20Z"
-            },
-            {
-              "id": 795613214,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3909047,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.17/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T11:38:20Z",
-              "updatedAt": "2026-11-26T11:38:21Z"
-            }
-          ]
-        },
-        {
-          "id": 459295062,
-          "tagName": "ks-v1.0.16",
-          "name": "LumePDF (Khushi Ji) ks-v1.0.16",
-          "publishedAt": "2026-11-26T11:03:48Z",
-          "createdAt": "2026-11-26T10:43:07Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/ks-v1.0.16",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4756381,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 795494821,
-              "name": "LumePDF.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 847258,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.16/LumePDF.apk",
-              "createdAt": "2026-11-26T11:03:46Z",
-              "updatedAt": "2026-11-26T11:03:47Z"
-            },
-            {
-              "id": 795494823,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3909123,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.16/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T11:03:46Z",
-              "updatedAt": "2026-11-26T11:03:47Z"
-            }
-          ]
-        },
-        {
-          "id": 459274771,
-          "tagName": "v1.0.14",
-          "name": "LumePDF v1.0.14",
-          "publishedAt": "2026-11-26T10:45:09Z",
-          "createdAt": "2026-11-26T10:43:07Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.14",
-          "totalDownloads": 5,
-          "assetCount": 2,
-          "totalSizeBytes": 4718720,
-          "platformBreakdown": {
-            "Android": 5
-          },
-          "assets": [
-            {
-              "id": 795428748,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 834927,
-              "downloadCount": 4,
-              "sharePercent": 80,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.14/LumePDF-release.apk",
-              "createdAt": "2026-11-26T10:45:08Z",
-              "updatedAt": "2026-11-26T10:45:08Z"
-            },
-            {
-              "id": 795428747,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3883793,
-              "downloadCount": 1,
-              "sharePercent": 20,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.14/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T10:45:08Z",
-              "updatedAt": "2026-11-26T10:45:08Z"
-            }
-          ]
-        },
-        {
-          "id": 459250533,
-          "tagName": "v1.0.12",
-          "name": "LumePDF v1.0.12",
-          "publishedAt": "2026-11-26T10:22:12Z",
-          "createdAt": "2026-11-26T10:20:16Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.12",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4717820,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 795347260,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 834471,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.12/LumePDF-release.apk",
-              "createdAt": "2026-11-26T10:22:10Z",
-              "updatedAt": "2026-11-26T10:22:11Z"
-            },
-            {
-              "id": 795347263,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3883349,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.12/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T10:22:10Z",
-              "updatedAt": "2026-11-26T10:22:11Z"
-            }
-          ]
-        },
-        {
-          "id": 459239973,
-          "tagName": "v1.0.11",
-          "name": "LumePDF v1.0.11",
-          "publishedAt": "2026-11-26T10:12:05Z",
-          "createdAt": "2026-11-26T10:09:58Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.11",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4715452,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 795310709,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 833719,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.11/LumePDF-release.apk",
-              "createdAt": "2026-11-26T10:12:04Z",
-              "updatedAt": "2026-11-26T10:12:05Z"
-            },
-            {
-              "id": 795310712,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3881733,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.11/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T10:12:04Z",
-              "updatedAt": "2026-11-26T10:12:05Z"
-            }
-          ]
-        },
-        {
-          "id": 459222990,
-          "tagName": "v1.0.10",
-          "name": "LumePDF v1.0.10",
-          "publishedAt": "2026-11-26T09:55:52Z",
-          "createdAt": "2026-11-26T09:54:00Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.10",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4715024,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 795252677,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 833539,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.10/LumePDF-release.apk",
-              "createdAt": "2026-11-26T09:55:50Z",
-              "updatedAt": "2026-11-26T09:55:51Z"
-            },
-            {
-              "id": 795252676,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3881485,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.10/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T09:55:50Z",
-              "updatedAt": "2026-11-26T09:55:51Z"
-            }
-          ]
-        },
-        {
-          "id": 459205031,
-          "tagName": "v1.0.9",
-          "name": "LumePDF v1.0.9",
-          "publishedAt": "2026-11-26T09:38:32Z",
-          "createdAt": "2026-11-26T09:36:28Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.9",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4702447,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 795193033,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 829319,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.9/LumePDF-release.apk",
-              "createdAt": "2026-11-26T09:38:30Z",
-              "updatedAt": "2026-11-26T09:38:31Z"
-            },
-            {
-              "id": 795193027,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3873128,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.9/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T09:38:30Z",
-              "updatedAt": "2026-11-26T09:38:31Z"
-            }
-          ]
-        },
-        {
-          "id": 459153043,
-          "tagName": "v1.0.8",
-          "name": "LumePDF v1.0.8",
-          "publishedAt": "2026-11-26T08:50:46Z",
-          "createdAt": "2026-11-26T08:49:10Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.8",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4698375,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 795029530,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 827939,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.8/LumePDF-release.apk",
-              "createdAt": "2026-11-26T08:50:45Z",
-              "updatedAt": "2026-11-26T08:50:45Z"
-            },
-            {
-              "id": 795029534,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3870436,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.8/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T08:50:45Z",
-              "updatedAt": "2026-11-26T08:50:46Z"
-            }
-          ]
-        },
-        {
-          "id": 459136548,
-          "tagName": "v1.0.7",
-          "name": "LumePDF v1.0.7",
-          "publishedAt": "2026-11-26T08:33:08Z",
-          "createdAt": "2026-11-26T08:31:15Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.7",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4697359,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 794965145,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 827559,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.7/LumePDF-release.apk",
-              "createdAt": "2026-11-26T08:33:06Z",
-              "updatedAt": "2026-11-26T08:33:06Z"
-            },
-            {
-              "id": 794965149,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3869800,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.7/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T08:33:06Z",
-              "updatedAt": "2026-11-26T08:33:07Z"
-            }
-          ]
-        },
-        {
-          "id": 459126945,
-          "tagName": "v1.0.6",
-          "name": "LumePDF v1.0.6",
-          "publishedAt": "2026-11-26T08:22:38Z",
-          "createdAt": "2026-11-26T08:20:58Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.6",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4695139,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 794930334,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 826999,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.6/LumePDF-release.apk",
-              "createdAt": "2026-11-26T08:22:37Z",
-              "updatedAt": "2026-11-26T08:22:38Z"
-            },
-            {
-              "id": 794930329,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3868140,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.6/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T08:22:37Z",
-              "updatedAt": "2026-11-26T08:22:38Z"
-            }
-          ]
-        },
-        {
-          "id": 459116560,
-          "tagName": "v1.0.5",
-          "name": "LumePDF v1.0.5",
-          "publishedAt": "2026-11-26T08:11:03Z",
-          "createdAt": "2026-11-26T08:09:29Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.5",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4695179,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 794896898,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 827039,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.5/LumePDF-release.apk",
-              "createdAt": "2026-11-26T08:11:02Z",
-              "updatedAt": "2026-11-26T08:11:02Z"
-            },
-            {
-              "id": 794896904,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3868140,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.5/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T08:11:02Z",
-              "updatedAt": "2026-11-26T08:11:02Z"
-            }
-          ]
-        },
-        {
-          "id": 459094447,
-          "tagName": "v1.0.4",
-          "name": "LumePDF v1.0.4",
-          "publishedAt": "2026-11-26T07:44:53Z",
-          "createdAt": "2026-11-26T07:43:13Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.4",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4693975,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 794819604,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 826655,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.4/LumePDF-release.apk",
-              "createdAt": "2026-11-26T07:44:52Z",
-              "updatedAt": "2026-11-26T07:44:52Z"
-            },
-            {
-              "id": 794819608,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3867320,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.4/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T07:44:52Z",
-              "updatedAt": "2026-11-26T07:44:52Z"
-            }
-          ]
-        },
-        {
-          "id": 459074144,
-          "tagName": "v1.0.3",
-          "name": "LumePDF v1.0.3",
-          "publishedAt": "2026-11-26T07:19:10Z",
-          "createdAt": "2026-11-26T07:17:07Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.3",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4681644,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 794742157,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 820543,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.3/LumePDF-release.apk",
-              "createdAt": "2026-11-26T07:19:08Z",
-              "updatedAt": "2026-11-26T07:19:08Z"
-            },
-            {
-              "id": 794742158,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3861101,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.3/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T07:19:08Z",
-              "updatedAt": "2026-11-26T07:19:08Z"
-            }
-          ]
-        },
-        {
-          "id": 459043319,
-          "tagName": "v1.0.2",
-          "name": "LumePDF v1.0.2",
-          "publishedAt": "2026-11-26T06:37:22Z",
-          "createdAt": "2026-11-26T06:35:51Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.2",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4638980,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 794630063,
-              "name": "LumePDF-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 804254,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.2/LumePDF-release.apk",
-              "createdAt": "2026-11-26T06:37:21Z",
-              "updatedAt": "2026-11-26T06:37:21Z"
-            },
-            {
-              "id": 794630066,
-              "name": "LumePDF-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3834726,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.2/LumePDF-debug.apk",
-              "createdAt": "2026-11-26T06:37:21Z",
-              "updatedAt": "2026-11-26T06:37:21Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "AMed-Clinic-Diary",
       "fullName": "BeginnerAman/AMed-Clinic-Diary",
       "displayName": "AMed-Clinic-Diary",
@@ -2985,18 +2336,18 @@
       "icon": null,
       "pinned": false,
       "order": null,
-      "pushedAt": "2026-12-30T17:17:23Z",
+      "pushedAt": "2026-12-31T05:38:14Z",
       "latestVersion": "v1.1.4",
       "latestReleaseName": "AMed v1.1.4",
       "latestReleaseDate": "2026-12-30T20:11:56Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4",
-      "latestReleaseDownloads": 2,
+      "latestReleaseDownloads": 4,
       "totalReleases": 17,
       "totalAssets": 34,
       "totalSizeBytes": 45404156,
-      "totalDownloads": 49,
+      "totalDownloads": 51,
       "platformBreakdown": {
-        "Android": 32,
+        "Android": 34,
         "Other": 17
       },
       "releases": [
@@ -3009,11 +2360,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4",
-          "totalDownloads": 2,
+          "totalDownloads": 4,
           "assetCount": 2,
           "totalSizeBytes": 2010323,
           "platformBreakdown": {
-            "Android": 1,
+            "Android": 3,
             "Other": 1
           },
           "assets": [
@@ -3023,8 +2374,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 2010149,
-              "downloadCount": 1,
-              "sharePercent": 50,
+              "downloadCount": 3,
+              "sharePercent": 75,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.4/AMed-v1.1.4.apk",
               "createdAt": "2026-12-30T20:11:52Z",
@@ -3037,7 +2388,7 @@
               "extension": ".txt",
               "sizeBytes": 174,
               "downloadCount": 1,
-              "sharePercent": 50,
+              "sharePercent": 25,
               "contentType": "text/plain; charset=utf-8",
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.4/SHA256SUMS.txt",
               "createdAt": "2026-12-30T20:11:52Z",
@@ -3762,6 +3113,655 @@
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.0.0-beta/SHA256SUMS.txt",
               "createdAt": "2026-12-29T15:36:28Z",
               "updatedAt": "2026-12-29T15:36:29Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LumePDF",
+      "fullName": "BeginnerAman/LumePDF",
+      "displayName": "LumePDF",
+      "description": "LumePDF - Ultra-lightweight Android PDF reader & organizer with Apple-style glass UI",
+      "url": "https://github.com/BeginnerAman/LumePDF",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2026-11-26T11:38:22Z",
+      "latestVersion": "ks-v1.0.17",
+      "latestReleaseName": "LumePDF (Khushi Ji) ks-v1.0.17",
+      "latestReleaseDate": "2026-11-26T11:38:22Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/ks-v1.0.17",
+      "latestReleaseDownloads": 4,
+      "totalReleases": 14,
+      "totalAssets": 28,
+      "totalSizeBytes": 65882720,
+      "totalDownloads": 51,
+      "platformBreakdown": {
+        "Android": 51
+      },
+      "releases": [
+        {
+          "id": 459331615,
+          "tagName": "ks-v1.0.17",
+          "name": "LumePDF (Khushi Ji) ks-v1.0.17",
+          "publishedAt": "2026-11-26T11:38:22Z",
+          "createdAt": "2026-11-26T10:43:07Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/ks-v1.0.17",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4756225,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 795613209,
+              "name": "LumePDF.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 847178,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.17/LumePDF.apk",
+              "createdAt": "2026-11-26T11:38:20Z",
+              "updatedAt": "2026-11-26T11:38:20Z"
+            },
+            {
+              "id": 795613214,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3909047,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.17/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T11:38:20Z",
+              "updatedAt": "2026-11-26T11:38:21Z"
+            }
+          ]
+        },
+        {
+          "id": 459295062,
+          "tagName": "ks-v1.0.16",
+          "name": "LumePDF (Khushi Ji) ks-v1.0.16",
+          "publishedAt": "2026-11-26T11:03:48Z",
+          "createdAt": "2026-11-26T10:43:07Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/ks-v1.0.16",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4756381,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 795494821,
+              "name": "LumePDF.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 847258,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.16/LumePDF.apk",
+              "createdAt": "2026-11-26T11:03:46Z",
+              "updatedAt": "2026-11-26T11:03:47Z"
+            },
+            {
+              "id": 795494823,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3909123,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/ks-v1.0.16/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T11:03:46Z",
+              "updatedAt": "2026-11-26T11:03:47Z"
+            }
+          ]
+        },
+        {
+          "id": 459274771,
+          "tagName": "v1.0.14",
+          "name": "LumePDF v1.0.14",
+          "publishedAt": "2026-11-26T10:45:09Z",
+          "createdAt": "2026-11-26T10:43:07Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.14",
+          "totalDownloads": 5,
+          "assetCount": 2,
+          "totalSizeBytes": 4718720,
+          "platformBreakdown": {
+            "Android": 5
+          },
+          "assets": [
+            {
+              "id": 795428748,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 834927,
+              "downloadCount": 4,
+              "sharePercent": 80,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.14/LumePDF-release.apk",
+              "createdAt": "2026-11-26T10:45:08Z",
+              "updatedAt": "2026-11-26T10:45:08Z"
+            },
+            {
+              "id": 795428747,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3883793,
+              "downloadCount": 1,
+              "sharePercent": 20,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.14/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T10:45:08Z",
+              "updatedAt": "2026-11-26T10:45:08Z"
+            }
+          ]
+        },
+        {
+          "id": 459250533,
+          "tagName": "v1.0.12",
+          "name": "LumePDF v1.0.12",
+          "publishedAt": "2026-11-26T10:22:12Z",
+          "createdAt": "2026-11-26T10:20:16Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.12",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4717820,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 795347260,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 834471,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.12/LumePDF-release.apk",
+              "createdAt": "2026-11-26T10:22:10Z",
+              "updatedAt": "2026-11-26T10:22:11Z"
+            },
+            {
+              "id": 795347263,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3883349,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.12/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T10:22:10Z",
+              "updatedAt": "2026-11-26T10:22:11Z"
+            }
+          ]
+        },
+        {
+          "id": 459239973,
+          "tagName": "v1.0.11",
+          "name": "LumePDF v1.0.11",
+          "publishedAt": "2026-11-26T10:12:05Z",
+          "createdAt": "2026-11-26T10:09:58Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.11",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4715452,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 795310709,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 833719,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.11/LumePDF-release.apk",
+              "createdAt": "2026-11-26T10:12:04Z",
+              "updatedAt": "2026-11-26T10:12:05Z"
+            },
+            {
+              "id": 795310712,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3881733,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.11/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T10:12:04Z",
+              "updatedAt": "2026-11-26T10:12:05Z"
+            }
+          ]
+        },
+        {
+          "id": 459222990,
+          "tagName": "v1.0.10",
+          "name": "LumePDF v1.0.10",
+          "publishedAt": "2026-11-26T09:55:52Z",
+          "createdAt": "2026-11-26T09:54:00Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.10",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4715024,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 795252677,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 833539,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.10/LumePDF-release.apk",
+              "createdAt": "2026-11-26T09:55:50Z",
+              "updatedAt": "2026-11-26T09:55:51Z"
+            },
+            {
+              "id": 795252676,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3881485,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.10/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T09:55:50Z",
+              "updatedAt": "2026-11-26T09:55:51Z"
+            }
+          ]
+        },
+        {
+          "id": 459205031,
+          "tagName": "v1.0.9",
+          "name": "LumePDF v1.0.9",
+          "publishedAt": "2026-11-26T09:38:32Z",
+          "createdAt": "2026-11-26T09:36:28Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.9",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4702447,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 795193033,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 829319,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.9/LumePDF-release.apk",
+              "createdAt": "2026-11-26T09:38:30Z",
+              "updatedAt": "2026-11-26T09:38:31Z"
+            },
+            {
+              "id": 795193027,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3873128,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.9/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T09:38:30Z",
+              "updatedAt": "2026-11-26T09:38:31Z"
+            }
+          ]
+        },
+        {
+          "id": 459153043,
+          "tagName": "v1.0.8",
+          "name": "LumePDF v1.0.8",
+          "publishedAt": "2026-11-26T08:50:46Z",
+          "createdAt": "2026-11-26T08:49:10Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.8",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4698375,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 795029530,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 827939,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.8/LumePDF-release.apk",
+              "createdAt": "2026-11-26T08:50:45Z",
+              "updatedAt": "2026-11-26T08:50:45Z"
+            },
+            {
+              "id": 795029534,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3870436,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.8/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T08:50:45Z",
+              "updatedAt": "2026-11-26T08:50:46Z"
+            }
+          ]
+        },
+        {
+          "id": 459136548,
+          "tagName": "v1.0.7",
+          "name": "LumePDF v1.0.7",
+          "publishedAt": "2026-11-26T08:33:08Z",
+          "createdAt": "2026-11-26T08:31:15Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.7",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4697359,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 794965145,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 827559,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.7/LumePDF-release.apk",
+              "createdAt": "2026-11-26T08:33:06Z",
+              "updatedAt": "2026-11-26T08:33:06Z"
+            },
+            {
+              "id": 794965149,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3869800,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.7/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T08:33:06Z",
+              "updatedAt": "2026-11-26T08:33:07Z"
+            }
+          ]
+        },
+        {
+          "id": 459126945,
+          "tagName": "v1.0.6",
+          "name": "LumePDF v1.0.6",
+          "publishedAt": "2026-11-26T08:22:38Z",
+          "createdAt": "2026-11-26T08:20:58Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.6",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4695139,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 794930334,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 826999,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.6/LumePDF-release.apk",
+              "createdAt": "2026-11-26T08:22:37Z",
+              "updatedAt": "2026-11-26T08:22:38Z"
+            },
+            {
+              "id": 794930329,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3868140,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.6/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T08:22:37Z",
+              "updatedAt": "2026-11-26T08:22:38Z"
+            }
+          ]
+        },
+        {
+          "id": 459116560,
+          "tagName": "v1.0.5",
+          "name": "LumePDF v1.0.5",
+          "publishedAt": "2026-11-26T08:11:03Z",
+          "createdAt": "2026-11-26T08:09:29Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.5",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4695179,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 794896898,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 827039,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.5/LumePDF-release.apk",
+              "createdAt": "2026-11-26T08:11:02Z",
+              "updatedAt": "2026-11-26T08:11:02Z"
+            },
+            {
+              "id": 794896904,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3868140,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.5/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T08:11:02Z",
+              "updatedAt": "2026-11-26T08:11:02Z"
+            }
+          ]
+        },
+        {
+          "id": 459094447,
+          "tagName": "v1.0.4",
+          "name": "LumePDF v1.0.4",
+          "publishedAt": "2026-11-26T07:44:53Z",
+          "createdAt": "2026-11-26T07:43:13Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.4",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4693975,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 794819604,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 826655,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.4/LumePDF-release.apk",
+              "createdAt": "2026-11-26T07:44:52Z",
+              "updatedAt": "2026-11-26T07:44:52Z"
+            },
+            {
+              "id": 794819608,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3867320,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.4/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T07:44:52Z",
+              "updatedAt": "2026-11-26T07:44:52Z"
+            }
+          ]
+        },
+        {
+          "id": 459074144,
+          "tagName": "v1.0.3",
+          "name": "LumePDF v1.0.3",
+          "publishedAt": "2026-11-26T07:19:10Z",
+          "createdAt": "2026-11-26T07:17:07Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.3",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4681644,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 794742157,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 820543,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.3/LumePDF-release.apk",
+              "createdAt": "2026-11-26T07:19:08Z",
+              "updatedAt": "2026-11-26T07:19:08Z"
+            },
+            {
+              "id": 794742158,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3861101,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.3/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T07:19:08Z",
+              "updatedAt": "2026-11-26T07:19:08Z"
+            }
+          ]
+        },
+        {
+          "id": 459043319,
+          "tagName": "v1.0.2",
+          "name": "LumePDF v1.0.2",
+          "publishedAt": "2026-11-26T06:37:22Z",
+          "createdAt": "2026-11-26T06:35:51Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumePDF/releases/tag/v1.0.2",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4638980,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 794630063,
+              "name": "LumePDF-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 804254,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.2/LumePDF-release.apk",
+              "createdAt": "2026-11-26T06:37:21Z",
+              "updatedAt": "2026-11-26T06:37:21Z"
+            },
+            {
+              "id": 794630066,
+              "name": "LumePDF-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3834726,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumePDF/releases/download/v1.0.2/LumePDF-debug.apk",
+              "createdAt": "2026-11-26T06:37:21Z",
+              "updatedAt": "2026-11-26T06:37:21Z"
             }
           ]
         }
@@ -5148,20 +5148,181 @@
       "icon": null,
       "pinned": false,
       "order": null,
-      "pushedAt": "2026-12-21T12:39:44Z",
-      "latestVersion": "v1.1.1",
-      "latestReleaseName": "LumeRead v1.1.1",
-      "latestReleaseDate": "2026-12-21T12:39:12Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.1.1",
-      "latestReleaseDownloads": 4,
-      "totalReleases": 5,
-      "totalAssets": 10,
-      "totalSizeBytes": 34560556,
-      "totalDownloads": 16,
+      "pushedAt": "2026-12-31T08:41:23Z",
+      "latestVersion": "v1.3.1",
+      "latestReleaseName": "LumeRead v1.3.1",
+      "latestReleaseDate": "2026-12-31T08:40:19Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
+      "latestReleaseDownloads": 5,
+      "totalReleases": 8,
+      "totalAssets": 18,
+      "totalSizeBytes": 57381396,
+      "totalDownloads": 27,
       "platformBreakdown": {
-        "Android": 16
+        "Android": 25,
+        "Other": 2
       },
       "releases": [
+        {
+          "id": 505110279,
+          "tagName": "v1.3.1",
+          "name": "LumeRead v1.3.1",
+          "publishedAt": "2026-12-31T08:40:19Z",
+          "createdAt": "2026-12-31T08:36:46Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
+          "totalDownloads": 5,
+          "assetCount": 3,
+          "totalSizeBytes": 7620082,
+          "platformBreakdown": {
+            "Android": 4,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 976924379,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2140004,
+              "downloadCount": 3,
+              "sharePercent": 60,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-release.apk",
+              "createdAt": "2026-12-31T08:40:18Z",
+              "updatedAt": "2026-12-31T08:40:19Z"
+            },
+            {
+              "id": 976924372,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5479906,
+              "downloadCount": 1,
+              "sharePercent": 20,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-debug.apk",
+              "createdAt": "2026-12-31T08:40:18Z",
+              "updatedAt": "2026-12-31T08:40:19Z"
+            },
+            {
+              "id": 976924371,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 172,
+              "downloadCount": 1,
+              "sharePercent": 20,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/SHA256SUMS.txt",
+              "createdAt": "2026-12-31T08:40:18Z",
+              "updatedAt": "2026-12-31T08:40:18Z"
+            }
+          ]
+        },
+        {
+          "id": 505098423,
+          "tagName": "v1.3.0",
+          "name": "LumeRead v1.3.0",
+          "publishedAt": "2026-12-31T08:27:33Z",
+          "createdAt": "2026-12-31T08:24:06Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.0",
+          "totalDownloads": 4,
+          "assetCount": 3,
+          "totalSizeBytes": 7619082,
+          "platformBreakdown": {
+            "Android": 3,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 976870656,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2139764,
+              "downloadCount": 2,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/LumeRead-release.apk",
+              "createdAt": "2026-12-31T08:27:24Z",
+              "updatedAt": "2026-12-31T08:27:25Z"
+            },
+            {
+              "id": 976870654,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5479146,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/LumeRead-debug.apk",
+              "createdAt": "2026-12-31T08:27:24Z",
+              "updatedAt": "2026-12-31T08:27:33Z"
+            },
+            {
+              "id": 976870655,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 172,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/SHA256SUMS.txt",
+              "createdAt": "2026-12-31T08:27:24Z",
+              "updatedAt": "2026-12-31T08:27:25Z"
+            }
+          ]
+        },
+        {
+          "id": 505072607,
+          "tagName": "v1.2.0",
+          "name": "LumeRead v1.2.0",
+          "publishedAt": "2026-12-31T07:58:44Z",
+          "createdAt": "2026-12-31T07:55:14Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.2.0",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 7581676,
+          "platformBreakdown": {
+            "Android": 2
+          },
+          "assets": [
+            {
+              "id": 976753302,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5452392,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.2.0/LumeRead-debug.apk",
+              "createdAt": "2026-12-31T07:58:43Z",
+              "updatedAt": "2026-12-31T07:58:44Z"
+            },
+            {
+              "id": 976753303,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2129284,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.2.0/LumeRead-release.apk",
+              "createdAt": "2026-12-31T07:58:43Z",
+              "updatedAt": "2026-12-31T07:58:44Z"
+            }
+          ]
+        },
         {
           "id": 491189230,
           "tagName": "v1.1.1",
