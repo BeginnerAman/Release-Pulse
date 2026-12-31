@@ -1,7 +1,7 @@
 {
   "owner": "BeginnerAman",
   "timezone": "UTC",
-  "updatedAt": "2026-12-31T13:47:13.867Z",
+  "updatedAt": "2026-12-31T23:03:18.443Z",
   "baselineDate": "2026-12-31",
   "baselineCapturedAt": "2026-12-31T04:43:52.118Z",
   "baselineAssets": {
@@ -459,7 +459,7 @@
     "970653461": 1,
     "970739265": 2,
     "970739268": 1,
-    "973836232": 3,
+    "973836232": 4,
     "973836233": 1,
     "976753302": 1,
     "976753303": 1,
@@ -468,11 +468,11 @@
     "976870656": 2,
     "976924371": 1,
     "976924372": 1,
-    "976924379": 3
+    "976924379": 4
   },
   "today": {
     "date": "2026-12-31",
-    "totalDelta": 15,
+    "totalDelta": 17,
     "appsCount": 3,
     "assetsCount": 10,
     "events": [
@@ -484,10 +484,23 @@
         "assetName": "LumeRead-release.apk",
         "platform": "Android",
         "extension": ".apk",
-        "delta": 3,
-        "currentCount": 3,
+        "delta": 4,
+        "currentCount": 4,
         "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-release.apk",
         "releaseUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1"
+      },
+      {
+        "assetId": 973836232,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.1.4",
+        "assetName": "AMed-v1.1.4.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 3,
+        "currentCount": 4,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.4/AMed-v1.1.4.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4"
       },
       {
         "assetId": 615342493,
@@ -501,19 +514,6 @@
         "currentCount": 279,
         "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
         "releaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0"
-      },
-      {
-        "assetId": 973836232,
-        "app": "AMed-Clinic-Diary",
-        "displayName": "AMed-Clinic-Diary",
-        "tagName": "v1.1.4",
-        "assetName": "AMed-v1.1.4.apk",
-        "platform": "Android",
-        "extension": ".apk",
-        "delta": 2,
-        "currentCount": 3,
-        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.4/AMed-v1.1.4.apk",
-        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4"
       },
       {
         "assetId": 976870656,

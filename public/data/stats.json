@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-31T13:47:13.867Z",
+  "generatedAt": "2026-12-31T23:03:18.443Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 894,
+    "totalDownloads": 896,
     "totalApps": 15,
     "totalReleases": 125,
     "totalAssets": 235,
     "totalSizeBytes": 1534584325,
     "platformBreakdown": {
-      "Android": 372,
+      "Android": 374,
       "Archive": 358,
       "Windows": 145,
       "Other": 19
     },
     "extensionBreakdown": {
-      ".apk": 371,
+      ".apk": 373,
       ".zip": 358,
       ".exe": 145,
       ".txt": 19,
@@ -2341,13 +2341,13 @@
       "latestReleaseName": "AMed v1.1.4",
       "latestReleaseDate": "2026-12-30T20:11:56Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4",
-      "latestReleaseDownloads": 4,
+      "latestReleaseDownloads": 5,
       "totalReleases": 17,
       "totalAssets": 34,
       "totalSizeBytes": 45404156,
-      "totalDownloads": 51,
+      "totalDownloads": 52,
       "platformBreakdown": {
-        "Android": 34,
+        "Android": 35,
         "Other": 17
       },
       "releases": [
@@ -2360,11 +2360,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4",
-          "totalDownloads": 4,
+          "totalDownloads": 5,
           "assetCount": 2,
           "totalSizeBytes": 2010323,
           "platformBreakdown": {
-            "Android": 3,
+            "Android": 4,
             "Other": 1
           },
           "assets": [
@@ -2374,8 +2374,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 2010149,
-              "downloadCount": 3,
-              "sharePercent": 75,
+              "downloadCount": 4,
+              "sharePercent": 80,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.4/AMed-v1.1.4.apk",
               "createdAt": "2026-12-30T20:11:52Z",
@@ -2388,7 +2388,7 @@
               "extension": ".txt",
               "sizeBytes": 174,
               "downloadCount": 1,
-              "sharePercent": 25,
+              "sharePercent": 20,
               "contentType": "text/plain; charset=utf-8",
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.4/SHA256SUMS.txt",
               "createdAt": "2026-12-30T20:11:52Z",
@@ -4651,6 +4651,428 @@
       ]
     },
     {
+      "name": "LumeRead",
+      "fullName": "BeginnerAman/LumeRead",
+      "displayName": "LumeRead",
+      "description": "Ultra-lightweight native Android reader for PDF (with clickable links), Markdown, plain text, and ZIP bundles — Apple-style glass UI, offline-first, cloud-built via GitHub Actions.",
+      "url": "https://github.com/BeginnerAman/LumeRead",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "github-actions",
+        "kotlin",
+        "lightweight",
+        "markdown-reader",
+        "offline",
+        "pdf-reader"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2026-12-31T08:41:23Z",
+      "latestVersion": "v1.3.1",
+      "latestReleaseName": "LumeRead v1.3.1",
+      "latestReleaseDate": "2026-12-31T08:40:19Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
+      "latestReleaseDownloads": 6,
+      "totalReleases": 8,
+      "totalAssets": 18,
+      "totalSizeBytes": 57381396,
+      "totalDownloads": 28,
+      "platformBreakdown": {
+        "Android": 26,
+        "Other": 2
+      },
+      "releases": [
+        {
+          "id": 505110279,
+          "tagName": "v1.3.1",
+          "name": "LumeRead v1.3.1",
+          "publishedAt": "2026-12-31T08:40:19Z",
+          "createdAt": "2026-12-31T08:36:46Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
+          "totalDownloads": 6,
+          "assetCount": 3,
+          "totalSizeBytes": 7620082,
+          "platformBreakdown": {
+            "Android": 5,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 976924379,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2140004,
+              "downloadCount": 4,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-release.apk",
+              "createdAt": "2026-12-31T08:40:18Z",
+              "updatedAt": "2026-12-31T08:40:19Z"
+            },
+            {
+              "id": 976924372,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5479906,
+              "downloadCount": 1,
+              "sharePercent": 16.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-debug.apk",
+              "createdAt": "2026-12-31T08:40:18Z",
+              "updatedAt": "2026-12-31T08:40:19Z"
+            },
+            {
+              "id": 976924371,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 172,
+              "downloadCount": 1,
+              "sharePercent": 16.7,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/SHA256SUMS.txt",
+              "createdAt": "2026-12-31T08:40:18Z",
+              "updatedAt": "2026-12-31T08:40:18Z"
+            }
+          ]
+        },
+        {
+          "id": 505098423,
+          "tagName": "v1.3.0",
+          "name": "LumeRead v1.3.0",
+          "publishedAt": "2026-12-31T08:27:33Z",
+          "createdAt": "2026-12-31T08:24:06Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.0",
+          "totalDownloads": 4,
+          "assetCount": 3,
+          "totalSizeBytes": 7619082,
+          "platformBreakdown": {
+            "Android": 3,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 976870656,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2139764,
+              "downloadCount": 2,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/LumeRead-release.apk",
+              "createdAt": "2026-12-31T08:27:24Z",
+              "updatedAt": "2026-12-31T08:27:25Z"
+            },
+            {
+              "id": 976870654,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5479146,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/LumeRead-debug.apk",
+              "createdAt": "2026-12-31T08:27:24Z",
+              "updatedAt": "2026-12-31T08:27:33Z"
+            },
+            {
+              "id": 976870655,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 172,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/SHA256SUMS.txt",
+              "createdAt": "2026-12-31T08:27:24Z",
+              "updatedAt": "2026-12-31T08:27:25Z"
+            }
+          ]
+        },
+        {
+          "id": 505072607,
+          "tagName": "v1.2.0",
+          "name": "LumeRead v1.2.0",
+          "publishedAt": "2026-12-31T07:58:44Z",
+          "createdAt": "2026-12-31T07:55:14Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.2.0",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 7581676,
+          "platformBreakdown": {
+            "Android": 2
+          },
+          "assets": [
+            {
+              "id": 976753302,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5452392,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.2.0/LumeRead-debug.apk",
+              "createdAt": "2026-12-31T07:58:43Z",
+              "updatedAt": "2026-12-31T07:58:44Z"
+            },
+            {
+              "id": 976753303,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2129284,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.2.0/LumeRead-release.apk",
+              "createdAt": "2026-12-31T07:58:43Z",
+              "updatedAt": "2026-12-31T07:58:44Z"
+            }
+          ]
+        },
+        {
+          "id": 491189230,
+          "tagName": "v1.1.1",
+          "name": "LumeRead v1.1.1",
+          "publishedAt": "2026-12-21T12:39:12Z",
+          "createdAt": "2026-12-21T12:35:57Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.1.1",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 7574372,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 915803506,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2126540,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.1/LumeRead-release.apk",
+              "createdAt": "2026-12-21T12:39:11Z",
+              "updatedAt": "2026-12-21T12:39:11Z"
+            },
+            {
+              "id": 915803504,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5447832,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.1/LumeRead-debug.apk",
+              "createdAt": "2026-12-21T12:39:11Z",
+              "updatedAt": "2026-12-21T12:39:11Z"
+            }
+          ]
+        },
+        {
+          "id": 491163052,
+          "tagName": "v1.1.0",
+          "name": "LumeRead v1.1.0",
+          "publishedAt": "2026-12-21T12:17:42Z",
+          "createdAt": "2026-12-21T12:14:38Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.1.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 7561880,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 915715603,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2122752,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.0/LumeRead-release.apk",
+              "createdAt": "2026-12-21T12:17:40Z",
+              "updatedAt": "2026-12-21T12:17:41Z"
+            },
+            {
+              "id": 915715600,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5439128,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.0/LumeRead-debug.apk",
+              "createdAt": "2026-12-21T12:17:40Z",
+              "updatedAt": "2026-12-21T12:17:41Z"
+            }
+          ]
+        },
+        {
+          "id": 491097971,
+          "tagName": "v1.0.1",
+          "name": "LumeRead v1.0.1",
+          "publishedAt": "2026-12-21T11:22:22Z",
+          "createdAt": "2026-12-21T11:18:33Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.0.1",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 7536561,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 915492379,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2113328,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.1/LumeRead-release.apk",
+              "createdAt": "2026-12-21T11:22:21Z",
+              "updatedAt": "2026-12-21T11:22:21Z"
+            },
+            {
+              "id": 915492382,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5423233,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.1/LumeRead-debug.apk",
+              "createdAt": "2026-12-21T11:22:21Z",
+              "updatedAt": "2026-12-21T11:22:21Z"
+            }
+          ]
+        },
+        {
+          "id": 491064544,
+          "tagName": "v1.0.0",
+          "name": "LumeRead v1.0.0",
+          "publishedAt": "2026-12-21T10:54:02Z",
+          "createdAt": "2026-12-21T10:51:06Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.0.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 7529781,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 915373689,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 5418637,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.0/LumeRead-debug.apk",
+              "createdAt": "2026-12-21T10:54:01Z",
+              "updatedAt": "2026-12-21T10:54:02Z"
+            },
+            {
+              "id": 915373688,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2111144,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.0/LumeRead-release.apk",
+              "createdAt": "2026-12-21T10:54:01Z",
+              "updatedAt": "2026-12-21T10:54:01Z"
+            }
+          ]
+        },
+        {
+          "id": 491048355,
+          "tagName": "v0.1.1",
+          "name": "LumeRead v0.1.1",
+          "publishedAt": "2026-12-21T10:40:19Z",
+          "createdAt": "2026-12-21T10:36:47Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v0.1.1",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4357962,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 915317148,
+              "name": "LumeRead-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3733172,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v0.1.1/LumeRead-debug.apk",
+              "createdAt": "2026-12-21T10:40:17Z",
+              "updatedAt": "2026-12-21T10:40:18Z"
+            },
+            {
+              "id": 915317147,
+              "name": "LumeRead-release.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 624790,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v0.1.1/LumeRead-release.apk",
+              "createdAt": "2026-12-21T10:40:17Z",
+              "updatedAt": "2026-12-21T10:40:18Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "LumeTime",
       "fullName": "BeginnerAman/LumeTime",
       "displayName": "LumeTime",
@@ -5118,428 +5540,6 @@
               "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v1.0.0/LumeTime-debug.apk",
               "createdAt": "2026-11-27T07:10:04Z",
               "updatedAt": "2026-11-27T07:10:05Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "LumeRead",
-      "fullName": "BeginnerAman/LumeRead",
-      "displayName": "LumeRead",
-      "description": "Ultra-lightweight native Android reader for PDF (with clickable links), Markdown, plain text, and ZIP bundles — Apple-style glass UI, offline-first, cloud-built via GitHub Actions.",
-      "url": "https://github.com/BeginnerAman/LumeRead",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "github-actions",
-        "kotlin",
-        "lightweight",
-        "markdown-reader",
-        "offline",
-        "pdf-reader"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "isPrivate": false,
-      "category": null,
-      "icon": null,
-      "pinned": false,
-      "order": null,
-      "pushedAt": "2026-12-31T08:41:23Z",
-      "latestVersion": "v1.3.1",
-      "latestReleaseName": "LumeRead v1.3.1",
-      "latestReleaseDate": "2026-12-31T08:40:19Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
-      "latestReleaseDownloads": 5,
-      "totalReleases": 8,
-      "totalAssets": 18,
-      "totalSizeBytes": 57381396,
-      "totalDownloads": 27,
-      "platformBreakdown": {
-        "Android": 25,
-        "Other": 2
-      },
-      "releases": [
-        {
-          "id": 505110279,
-          "tagName": "v1.3.1",
-          "name": "LumeRead v1.3.1",
-          "publishedAt": "2026-12-31T08:40:19Z",
-          "createdAt": "2026-12-31T08:36:46Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
-          "totalDownloads": 5,
-          "assetCount": 3,
-          "totalSizeBytes": 7620082,
-          "platformBreakdown": {
-            "Android": 4,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 976924379,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2140004,
-              "downloadCount": 3,
-              "sharePercent": 60,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-release.apk",
-              "createdAt": "2026-12-31T08:40:18Z",
-              "updatedAt": "2026-12-31T08:40:19Z"
-            },
-            {
-              "id": 976924372,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5479906,
-              "downloadCount": 1,
-              "sharePercent": 20,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-debug.apk",
-              "createdAt": "2026-12-31T08:40:18Z",
-              "updatedAt": "2026-12-31T08:40:19Z"
-            },
-            {
-              "id": 976924371,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 172,
-              "downloadCount": 1,
-              "sharePercent": 20,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/SHA256SUMS.txt",
-              "createdAt": "2026-12-31T08:40:18Z",
-              "updatedAt": "2026-12-31T08:40:18Z"
-            }
-          ]
-        },
-        {
-          "id": 505098423,
-          "tagName": "v1.3.0",
-          "name": "LumeRead v1.3.0",
-          "publishedAt": "2026-12-31T08:27:33Z",
-          "createdAt": "2026-12-31T08:24:06Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.0",
-          "totalDownloads": 4,
-          "assetCount": 3,
-          "totalSizeBytes": 7619082,
-          "platformBreakdown": {
-            "Android": 3,
-            "Other": 1
-          },
-          "assets": [
-            {
-              "id": 976870656,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2139764,
-              "downloadCount": 2,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/LumeRead-release.apk",
-              "createdAt": "2026-12-31T08:27:24Z",
-              "updatedAt": "2026-12-31T08:27:25Z"
-            },
-            {
-              "id": 976870654,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5479146,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/LumeRead-debug.apk",
-              "createdAt": "2026-12-31T08:27:24Z",
-              "updatedAt": "2026-12-31T08:27:33Z"
-            },
-            {
-              "id": 976870655,
-              "name": "SHA256SUMS.txt",
-              "platform": "Other",
-              "extension": ".txt",
-              "sizeBytes": 172,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.0/SHA256SUMS.txt",
-              "createdAt": "2026-12-31T08:27:24Z",
-              "updatedAt": "2026-12-31T08:27:25Z"
-            }
-          ]
-        },
-        {
-          "id": 505072607,
-          "tagName": "v1.2.0",
-          "name": "LumeRead v1.2.0",
-          "publishedAt": "2026-12-31T07:58:44Z",
-          "createdAt": "2026-12-31T07:55:14Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.2.0",
-          "totalDownloads": 2,
-          "assetCount": 2,
-          "totalSizeBytes": 7581676,
-          "platformBreakdown": {
-            "Android": 2
-          },
-          "assets": [
-            {
-              "id": 976753302,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5452392,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.2.0/LumeRead-debug.apk",
-              "createdAt": "2026-12-31T07:58:43Z",
-              "updatedAt": "2026-12-31T07:58:44Z"
-            },
-            {
-              "id": 976753303,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2129284,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.2.0/LumeRead-release.apk",
-              "createdAt": "2026-12-31T07:58:43Z",
-              "updatedAt": "2026-12-31T07:58:44Z"
-            }
-          ]
-        },
-        {
-          "id": 491189230,
-          "tagName": "v1.1.1",
-          "name": "LumeRead v1.1.1",
-          "publishedAt": "2026-12-21T12:39:12Z",
-          "createdAt": "2026-12-21T12:35:57Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.1.1",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 7574372,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 915803506,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2126540,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.1/LumeRead-release.apk",
-              "createdAt": "2026-12-21T12:39:11Z",
-              "updatedAt": "2026-12-21T12:39:11Z"
-            },
-            {
-              "id": 915803504,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5447832,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.1/LumeRead-debug.apk",
-              "createdAt": "2026-12-21T12:39:11Z",
-              "updatedAt": "2026-12-21T12:39:11Z"
-            }
-          ]
-        },
-        {
-          "id": 491163052,
-          "tagName": "v1.1.0",
-          "name": "LumeRead v1.1.0",
-          "publishedAt": "2026-12-21T12:17:42Z",
-          "createdAt": "2026-12-21T12:14:38Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.1.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 7561880,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 915715603,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2122752,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.0/LumeRead-release.apk",
-              "createdAt": "2026-12-21T12:17:40Z",
-              "updatedAt": "2026-12-21T12:17:41Z"
-            },
-            {
-              "id": 915715600,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5439128,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.1.0/LumeRead-debug.apk",
-              "createdAt": "2026-12-21T12:17:40Z",
-              "updatedAt": "2026-12-21T12:17:41Z"
-            }
-          ]
-        },
-        {
-          "id": 491097971,
-          "tagName": "v1.0.1",
-          "name": "LumeRead v1.0.1",
-          "publishedAt": "2026-12-21T11:22:22Z",
-          "createdAt": "2026-12-21T11:18:33Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.0.1",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 7536561,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 915492379,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2113328,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.1/LumeRead-release.apk",
-              "createdAt": "2026-12-21T11:22:21Z",
-              "updatedAt": "2026-12-21T11:22:21Z"
-            },
-            {
-              "id": 915492382,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5423233,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.1/LumeRead-debug.apk",
-              "createdAt": "2026-12-21T11:22:21Z",
-              "updatedAt": "2026-12-21T11:22:21Z"
-            }
-          ]
-        },
-        {
-          "id": 491064544,
-          "tagName": "v1.0.0",
-          "name": "LumeRead v1.0.0",
-          "publishedAt": "2026-12-21T10:54:02Z",
-          "createdAt": "2026-12-21T10:51:06Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.0.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 7529781,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 915373689,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 5418637,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.0/LumeRead-debug.apk",
-              "createdAt": "2026-12-21T10:54:01Z",
-              "updatedAt": "2026-12-21T10:54:02Z"
-            },
-            {
-              "id": 915373688,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 2111144,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.0.0/LumeRead-release.apk",
-              "createdAt": "2026-12-21T10:54:01Z",
-              "updatedAt": "2026-12-21T10:54:01Z"
-            }
-          ]
-        },
-        {
-          "id": 491048355,
-          "tagName": "v0.1.1",
-          "name": "LumeRead v0.1.1",
-          "publishedAt": "2026-12-21T10:40:19Z",
-          "createdAt": "2026-12-21T10:36:47Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v0.1.1",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4357962,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 915317148,
-              "name": "LumeRead-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3733172,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v0.1.1/LumeRead-debug.apk",
-              "createdAt": "2026-12-21T10:40:17Z",
-              "updatedAt": "2026-12-21T10:40:18Z"
-            },
-            {
-              "id": 915317147,
-              "name": "LumeRead-release.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 624790,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v0.1.1/LumeRead-release.apk",
-              "createdAt": "2026-12-21T10:40:17Z",
-              "updatedAt": "2026-12-21T10:40:18Z"
             }
           ]
         }
