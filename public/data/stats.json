@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2027-01-01T14:22:57.229Z",
+  "generatedAt": "2027-01-01T23:09:18.136Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 909,
+    "totalDownloads": 910,
     "totalApps": 15,
     "totalReleases": 126,
     "totalAssets": 237,
     "totalSizeBytes": 1536594641,
     "platformBreakdown": {
-      "Android": 380,
+      "Android": 381,
       "Archive": 359,
       "Windows": 150,
       "Other": 20
     },
     "extensionBreakdown": {
-      ".apk": 379,
+      ".apk": 380,
       ".zip": 359,
       ".exe": 150,
       ".txt": 20,
@@ -4696,6 +4696,479 @@
       ]
     },
     {
+      "name": "LumeTime",
+      "fullName": "BeginnerAman/LumeTime",
+      "displayName": "LumeTime",
+      "description": "LumeTime - Ultra-lightweight Apple Liquid Glass Countdown, Year Tracker and Zero-Drain Widgets for Android",
+      "url": "https://github.com/BeginnerAman/LumeTime",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2026-11-29T16:06:19Z",
+      "latestVersion": "v7.0.0",
+      "latestReleaseName": "LumeTime v7.0.0",
+      "latestReleaseDate": "2026-11-29T16:09:26Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0",
+      "latestReleaseDownloads": 4,
+      "totalReleases": 10,
+      "totalAssets": 20,
+      "totalSizeBytes": 50359925,
+      "totalDownloads": 29,
+      "platformBreakdown": {
+        "Android": 29
+      },
+      "releases": [
+        {
+          "id": 462478321,
+          "tagName": "v7.0.0",
+          "name": "LumeTime v7.0.0",
+          "publishedAt": "2026-11-29T16:09:26Z",
+          "createdAt": "2026-11-29T16:06:11Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 5160872,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 808987221,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4171486,
+              "downloadCount": 2,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-29T16:09:25Z",
+              "updatedAt": "2026-11-29T16:09:26Z"
+            },
+            {
+              "id": 808987223,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 989386,
+              "downloadCount": 2,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime.apk",
+              "createdAt": "2026-11-29T16:09:26Z",
+              "updatedAt": "2026-11-29T16:09:26Z"
+            }
+          ]
+        },
+        {
+          "id": 460835755,
+          "tagName": "v6.2.0",
+          "name": "LumeTime v6.2.0",
+          "publishedAt": "2026-11-27T16:26:36Z",
+          "createdAt": "2026-11-27T16:23:42Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v6.2.0",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 5121501,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 801201499,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 972913,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.2.0/LumeTime.apk",
+              "createdAt": "2026-11-27T16:26:35Z",
+              "updatedAt": "2026-11-27T16:26:36Z"
+            },
+            {
+              "id": 801201502,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4148588,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.2.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T16:26:35Z",
+              "updatedAt": "2026-11-27T16:26:36Z"
+            }
+          ]
+        },
+        {
+          "id": 460830975,
+          "tagName": "v6.1.0",
+          "name": "LumeTime v6.1.0",
+          "publishedAt": "2026-11-27T16:21:39Z",
+          "createdAt": "2026-11-27T16:19:05Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v6.1.0",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 5109918,
+          "platformBreakdown": {
+            "Android": 2
+          },
+          "assets": [
+            {
+              "id": 801183681,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4141930,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.1.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T16:21:38Z",
+              "updatedAt": "2026-11-27T16:21:39Z"
+            },
+            {
+              "id": 801183683,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 967988,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.1.0/LumeTime.apk",
+              "createdAt": "2026-11-27T16:21:38Z",
+              "updatedAt": "2026-11-27T16:21:38Z"
+            }
+          ]
+        },
+        {
+          "id": 460815594,
+          "tagName": "v6.0.0",
+          "name": "LumeTime v6.0.0",
+          "publishedAt": "2026-11-27T16:05:54Z",
+          "createdAt": "2026-11-27T16:03:02Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v6.0.0",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 5107102,
+          "platformBreakdown": {
+            "Android": 2
+          },
+          "assets": [
+            {
+              "id": 801130934,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4140342,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T16:05:53Z",
+              "updatedAt": "2026-11-27T16:05:54Z"
+            },
+            {
+              "id": 801130936,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 966760,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.0.0/LumeTime.apk",
+              "createdAt": "2026-11-27T16:05:53Z",
+              "updatedAt": "2026-11-27T16:05:54Z"
+            }
+          ]
+        },
+        {
+          "id": 460804529,
+          "tagName": "v5.0.0",
+          "name": "LumeTime v5.0.0",
+          "publishedAt": "2026-11-27T15:55:14Z",
+          "createdAt": "2026-11-27T15:52:19Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v5.0.0",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 5095134,
+          "platformBreakdown": {
+            "Android": 2
+          },
+          "assets": [
+            {
+              "id": 801095303,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4132582,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v5.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T15:55:13Z",
+              "updatedAt": "2026-11-27T15:55:14Z"
+            },
+            {
+              "id": 801095305,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 962552,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v5.0.0/LumeTime.apk",
+              "createdAt": "2026-11-27T15:55:13Z",
+              "updatedAt": "2026-11-27T15:55:14Z"
+            }
+          ]
+        },
+        {
+          "id": 460794452,
+          "tagName": "v4.1.0",
+          "name": "LumeTime v4.1.0",
+          "publishedAt": "2026-11-27T15:45:32Z",
+          "createdAt": "2026-11-27T15:43:18Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v4.1.0",
+          "totalDownloads": 2,
+          "assetCount": 2,
+          "totalSizeBytes": 5059326,
+          "platformBreakdown": {
+            "Android": 2
+          },
+          "assets": [
+            {
+              "id": 801063143,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4113330,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.1.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T15:45:32Z",
+              "updatedAt": "2026-11-27T15:45:32Z"
+            },
+            {
+              "id": 801063129,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 945996,
+              "downloadCount": 1,
+              "sharePercent": 50,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.1.0/LumeTime.apk",
+              "createdAt": "2026-11-27T15:45:31Z",
+              "updatedAt": "2026-11-27T15:45:32Z"
+            }
+          ]
+        },
+        {
+          "id": 460717196,
+          "tagName": "v4.0.0",
+          "name": "LumeTime v4.0.0",
+          "publishedAt": "2026-11-27T14:40:47Z",
+          "createdAt": "2026-11-27T14:37:18Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v4.0.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 5054562,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 800848886,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 944308,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.0.0/LumeTime.apk",
+              "createdAt": "2026-11-27T14:40:46Z",
+              "updatedAt": "2026-11-27T14:40:47Z"
+            },
+            {
+              "id": 800848887,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4110254,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T14:40:46Z",
+              "updatedAt": "2026-11-27T14:40:47Z"
+            }
+          ]
+        },
+        {
+          "id": 460625112,
+          "tagName": "v3.0.0",
+          "name": "LumeTime v3.0.0",
+          "publishedAt": "2026-11-27T13:18:04Z",
+          "createdAt": "2026-11-27T13:14:48Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v3.0.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4973988,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 800573268,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 918084,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v3.0.0/LumeTime.apk",
+              "createdAt": "2026-11-27T13:18:03Z",
+              "updatedAt": "2026-11-27T13:18:03Z"
+            },
+            {
+              "id": 800573267,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 4055904,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v3.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T13:18:03Z",
+              "updatedAt": "2026-11-27T13:18:03Z"
+            }
+          ]
+        },
+        {
+          "id": 460396931,
+          "tagName": "v2.0.0",
+          "name": "LumeTime v2.0.0",
+          "publishedAt": "2026-11-27T09:35:55Z",
+          "createdAt": "2026-11-27T09:33:35Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v2.0.0",
+          "totalDownloads": 4,
+          "assetCount": 2,
+          "totalSizeBytes": 4861769,
+          "platformBreakdown": {
+            "Android": 4
+          },
+          "assets": [
+            {
+              "id": 799854703,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 879372,
+              "downloadCount": 3,
+              "sharePercent": 75,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v2.0.0/LumeTime.apk",
+              "createdAt": "2026-11-27T09:35:54Z",
+              "updatedAt": "2026-11-27T09:35:54Z"
+            },
+            {
+              "id": 799854698,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3982397,
+              "downloadCount": 1,
+              "sharePercent": 25,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v2.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T09:35:54Z",
+              "updatedAt": "2026-11-27T09:35:54Z"
+            }
+          ]
+        },
+        {
+          "id": 460267483,
+          "tagName": "v1.0.0",
+          "name": "LumeTime v1.0.0",
+          "publishedAt": "2026-11-27T07:10:05Z",
+          "createdAt": "2026-11-27T07:07:41Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v1.0.0",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 4815753,
+          "platformBreakdown": {
+            "Android": 3
+          },
+          "assets": [
+            {
+              "id": 799388532,
+              "name": "LumeTime.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 861322,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v1.0.0/LumeTime.apk",
+              "createdAt": "2026-11-27T07:10:04Z",
+              "updatedAt": "2026-11-27T07:10:04Z"
+            },
+            {
+              "id": 799388544,
+              "name": "LumeTime-debug.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 3954431,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v1.0.0/LumeTime-debug.apk",
+              "createdAt": "2026-11-27T07:10:04Z",
+              "updatedAt": "2026-11-27T07:10:05Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "LumeRead",
       "fullName": "BeginnerAman/LumeRead",
       "displayName": "LumeRead",
@@ -5112,479 +5585,6 @@
               "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v0.1.1/LumeRead-release.apk",
               "createdAt": "2026-12-21T10:40:17Z",
               "updatedAt": "2026-12-21T10:40:18Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "LumeTime",
-      "fullName": "BeginnerAman/LumeTime",
-      "displayName": "LumeTime",
-      "description": "LumeTime - Ultra-lightweight Apple Liquid Glass Countdown, Year Tracker and Zero-Drain Widgets for Android",
-      "url": "https://github.com/BeginnerAman/LumeTime",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "isPrivate": false,
-      "category": null,
-      "icon": null,
-      "pinned": false,
-      "order": null,
-      "pushedAt": "2026-11-29T16:06:19Z",
-      "latestVersion": "v7.0.0",
-      "latestReleaseName": "LumeTime v7.0.0",
-      "latestReleaseDate": "2026-11-29T16:09:26Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0",
-      "latestReleaseDownloads": 3,
-      "totalReleases": 10,
-      "totalAssets": 20,
-      "totalSizeBytes": 50359925,
-      "totalDownloads": 28,
-      "platformBreakdown": {
-        "Android": 28
-      },
-      "releases": [
-        {
-          "id": 462478321,
-          "tagName": "v7.0.0",
-          "name": "LumeTime v7.0.0",
-          "publishedAt": "2026-11-29T16:09:26Z",
-          "createdAt": "2026-11-29T16:06:11Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 5160872,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 808987223,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 989386,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime.apk",
-              "createdAt": "2026-11-29T16:09:26Z",
-              "updatedAt": "2026-11-29T16:09:26Z"
-            },
-            {
-              "id": 808987221,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4171486,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-29T16:09:25Z",
-              "updatedAt": "2026-11-29T16:09:26Z"
-            }
-          ]
-        },
-        {
-          "id": 460835755,
-          "tagName": "v6.2.0",
-          "name": "LumeTime v6.2.0",
-          "publishedAt": "2026-11-27T16:26:36Z",
-          "createdAt": "2026-11-27T16:23:42Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v6.2.0",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 5121501,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 801201499,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 972913,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.2.0/LumeTime.apk",
-              "createdAt": "2026-11-27T16:26:35Z",
-              "updatedAt": "2026-11-27T16:26:36Z"
-            },
-            {
-              "id": 801201502,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4148588,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.2.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T16:26:35Z",
-              "updatedAt": "2026-11-27T16:26:36Z"
-            }
-          ]
-        },
-        {
-          "id": 460830975,
-          "tagName": "v6.1.0",
-          "name": "LumeTime v6.1.0",
-          "publishedAt": "2026-11-27T16:21:39Z",
-          "createdAt": "2026-11-27T16:19:05Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v6.1.0",
-          "totalDownloads": 2,
-          "assetCount": 2,
-          "totalSizeBytes": 5109918,
-          "platformBreakdown": {
-            "Android": 2
-          },
-          "assets": [
-            {
-              "id": 801183681,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4141930,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.1.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T16:21:38Z",
-              "updatedAt": "2026-11-27T16:21:39Z"
-            },
-            {
-              "id": 801183683,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 967988,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.1.0/LumeTime.apk",
-              "createdAt": "2026-11-27T16:21:38Z",
-              "updatedAt": "2026-11-27T16:21:38Z"
-            }
-          ]
-        },
-        {
-          "id": 460815594,
-          "tagName": "v6.0.0",
-          "name": "LumeTime v6.0.0",
-          "publishedAt": "2026-11-27T16:05:54Z",
-          "createdAt": "2026-11-27T16:03:02Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v6.0.0",
-          "totalDownloads": 2,
-          "assetCount": 2,
-          "totalSizeBytes": 5107102,
-          "platformBreakdown": {
-            "Android": 2
-          },
-          "assets": [
-            {
-              "id": 801130934,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4140342,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T16:05:53Z",
-              "updatedAt": "2026-11-27T16:05:54Z"
-            },
-            {
-              "id": 801130936,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 966760,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v6.0.0/LumeTime.apk",
-              "createdAt": "2026-11-27T16:05:53Z",
-              "updatedAt": "2026-11-27T16:05:54Z"
-            }
-          ]
-        },
-        {
-          "id": 460804529,
-          "tagName": "v5.0.0",
-          "name": "LumeTime v5.0.0",
-          "publishedAt": "2026-11-27T15:55:14Z",
-          "createdAt": "2026-11-27T15:52:19Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v5.0.0",
-          "totalDownloads": 2,
-          "assetCount": 2,
-          "totalSizeBytes": 5095134,
-          "platformBreakdown": {
-            "Android": 2
-          },
-          "assets": [
-            {
-              "id": 801095303,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4132582,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v5.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T15:55:13Z",
-              "updatedAt": "2026-11-27T15:55:14Z"
-            },
-            {
-              "id": 801095305,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 962552,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v5.0.0/LumeTime.apk",
-              "createdAt": "2026-11-27T15:55:13Z",
-              "updatedAt": "2026-11-27T15:55:14Z"
-            }
-          ]
-        },
-        {
-          "id": 460794452,
-          "tagName": "v4.1.0",
-          "name": "LumeTime v4.1.0",
-          "publishedAt": "2026-11-27T15:45:32Z",
-          "createdAt": "2026-11-27T15:43:18Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v4.1.0",
-          "totalDownloads": 2,
-          "assetCount": 2,
-          "totalSizeBytes": 5059326,
-          "platformBreakdown": {
-            "Android": 2
-          },
-          "assets": [
-            {
-              "id": 801063143,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4113330,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.1.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T15:45:32Z",
-              "updatedAt": "2026-11-27T15:45:32Z"
-            },
-            {
-              "id": 801063129,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 945996,
-              "downloadCount": 1,
-              "sharePercent": 50,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.1.0/LumeTime.apk",
-              "createdAt": "2026-11-27T15:45:31Z",
-              "updatedAt": "2026-11-27T15:45:32Z"
-            }
-          ]
-        },
-        {
-          "id": 460717196,
-          "tagName": "v4.0.0",
-          "name": "LumeTime v4.0.0",
-          "publishedAt": "2026-11-27T14:40:47Z",
-          "createdAt": "2026-11-27T14:37:18Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v4.0.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 5054562,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 800848886,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 944308,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.0.0/LumeTime.apk",
-              "createdAt": "2026-11-27T14:40:46Z",
-              "updatedAt": "2026-11-27T14:40:47Z"
-            },
-            {
-              "id": 800848887,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4110254,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v4.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T14:40:46Z",
-              "updatedAt": "2026-11-27T14:40:47Z"
-            }
-          ]
-        },
-        {
-          "id": 460625112,
-          "tagName": "v3.0.0",
-          "name": "LumeTime v3.0.0",
-          "publishedAt": "2026-11-27T13:18:04Z",
-          "createdAt": "2026-11-27T13:14:48Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v3.0.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4973988,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 800573268,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 918084,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v3.0.0/LumeTime.apk",
-              "createdAt": "2026-11-27T13:18:03Z",
-              "updatedAt": "2026-11-27T13:18:03Z"
-            },
-            {
-              "id": 800573267,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 4055904,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v3.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T13:18:03Z",
-              "updatedAt": "2026-11-27T13:18:03Z"
-            }
-          ]
-        },
-        {
-          "id": 460396931,
-          "tagName": "v2.0.0",
-          "name": "LumeTime v2.0.0",
-          "publishedAt": "2026-11-27T09:35:55Z",
-          "createdAt": "2026-11-27T09:33:35Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v2.0.0",
-          "totalDownloads": 4,
-          "assetCount": 2,
-          "totalSizeBytes": 4861769,
-          "platformBreakdown": {
-            "Android": 4
-          },
-          "assets": [
-            {
-              "id": 799854703,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 879372,
-              "downloadCount": 3,
-              "sharePercent": 75,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v2.0.0/LumeTime.apk",
-              "createdAt": "2026-11-27T09:35:54Z",
-              "updatedAt": "2026-11-27T09:35:54Z"
-            },
-            {
-              "id": 799854698,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3982397,
-              "downloadCount": 1,
-              "sharePercent": 25,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v2.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T09:35:54Z",
-              "updatedAt": "2026-11-27T09:35:54Z"
-            }
-          ]
-        },
-        {
-          "id": 460267483,
-          "tagName": "v1.0.0",
-          "name": "LumeTime v1.0.0",
-          "publishedAt": "2026-11-27T07:10:05Z",
-          "createdAt": "2026-11-27T07:07:41Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v1.0.0",
-          "totalDownloads": 3,
-          "assetCount": 2,
-          "totalSizeBytes": 4815753,
-          "platformBreakdown": {
-            "Android": 3
-          },
-          "assets": [
-            {
-              "id": 799388532,
-              "name": "LumeTime.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 861322,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v1.0.0/LumeTime.apk",
-              "createdAt": "2026-11-27T07:10:04Z",
-              "updatedAt": "2026-11-27T07:10:04Z"
-            },
-            {
-              "id": 799388544,
-              "name": "LumeTime-debug.apk",
-              "platform": "Android",
-              "extension": ".apk",
-              "sizeBytes": 3954431,
-              "downloadCount": 1,
-              "sharePercent": 33.3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v1.0.0/LumeTime-debug.apk",
-              "createdAt": "2026-11-27T07:10:04Z",
-              "updatedAt": "2026-11-27T07:10:05Z"
             }
           ]
         }

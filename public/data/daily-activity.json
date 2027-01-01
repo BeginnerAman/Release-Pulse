@@ -1,7 +1,7 @@
 {
   "owner": "BeginnerAman",
   "timezone": "UTC",
-  "updatedAt": "2027-01-01T14:22:57.229Z",
+  "updatedAt": "2027-01-01T23:09:18.136Z",
   "baselineDate": "2027-01-01",
   "baselineCapturedAt": "2027-01-01T04:58:53.109Z",
   "baselineAssets": {
@@ -418,7 +418,7 @@
     "801201499": 3,
     "801201502": 1,
     "805310904": 1,
-    "808987221": 1,
+    "808987221": 2,
     "808987223": 2,
     "809187352": 11,
     "909305975": 1,
@@ -482,9 +482,9 @@
   },
   "today": {
     "date": "2027-01-01",
-    "totalDelta": 13,
-    "appsCount": 6,
-    "assetsCount": 11,
+    "totalDelta": 14,
+    "appsCount": 7,
+    "assetsCount": 12,
     "events": [
       {
         "assetId": 982953310,
@@ -550,6 +550,19 @@
         "currentCount": 1,
         "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/SHA256SUMS.txt",
         "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5"
+      },
+      {
+        "assetId": 808987221,
+        "app": "LumeTime",
+        "displayName": "LumeTime",
+        "tagName": "v7.0.0",
+        "assetName": "LumeTime-debug.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 1,
+        "currentCount": 2,
+        "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime-debug.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0"
       },
       {
         "assetId": 794917038,
