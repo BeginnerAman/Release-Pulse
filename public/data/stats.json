@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2027-01-01T04:58:53.109Z",
+  "generatedAt": "2027-01-01T14:22:57.229Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 901,
+    "totalDownloads": 909,
     "totalApps": 15,
-    "totalReleases": 125,
-    "totalAssets": 235,
-    "totalSizeBytes": 1534584325,
+    "totalReleases": 126,
+    "totalAssets": 237,
+    "totalSizeBytes": 1536594641,
     "platformBreakdown": {
-      "Android": 378,
+      "Android": 380,
       "Archive": 359,
-      "Windows": 145,
-      "Other": 19
+      "Windows": 150,
+      "Other": 20
     },
     "extensionBreakdown": {
-      ".apk": 377,
+      ".apk": 379,
       ".zip": 359,
-      ".exe": 145,
-      ".txt": 19,
+      ".exe": 150,
+      ".txt": 20,
       ".aab": 1
     }
   },
@@ -2172,13 +2172,13 @@
       "latestReleaseName": "ADrop v3.1.0 - Fast Boot, Instant Launch and Re-Open Reliability",
       "latestReleaseDate": "2026-11-11T03:27:01Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/ADrop/releases/tag/v3.1.0",
-      "latestReleaseDownloads": 22,
+      "latestReleaseDownloads": 23,
       "totalReleases": 3,
       "totalAssets": 6,
       "totalSizeBytes": 121816675,
-      "totalDownloads": 128,
+      "totalDownloads": 129,
       "platformBreakdown": {
-        "Windows": 77,
+        "Windows": 78,
         "Archive": 51
       },
       "releases": [
@@ -2191,12 +2191,12 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/ADrop/releases/tag/v3.1.0",
-          "totalDownloads": 22,
+          "totalDownloads": 23,
           "assetCount": 2,
           "totalSizeBytes": 45210839,
           "platformBreakdown": {
             "Archive": 13,
-            "Windows": 9
+            "Windows": 10
           },
           "assets": [
             {
@@ -2206,7 +2206,7 @@
               "extension": ".zip",
               "sizeBytes": 22645339,
               "downloadCount": 13,
-              "sharePercent": 59.1,
+              "sharePercent": 56.5,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/ADrop/releases/download/v3.1.0/ADrop-Portable.zip",
               "createdAt": "2026-11-11T03:53:16Z",
@@ -2218,8 +2218,8 @@
               "platform": "Windows",
               "extension": ".exe",
               "sizeBytes": 22565500,
-              "downloadCount": 9,
-              "sharePercent": 40.9,
+              "downloadCount": 10,
+              "sharePercent": 43.5,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/ADrop/releases/download/v3.1.0/ADrop.exe",
               "createdAt": "2026-11-11T03:52:11Z",
@@ -2336,21 +2336,66 @@
       "icon": null,
       "pinned": false,
       "order": null,
-      "pushedAt": "2026-12-31T05:38:14Z",
-      "latestVersion": "v1.1.4",
-      "latestReleaseName": "AMed v1.1.4",
-      "latestReleaseDate": "2026-12-30T20:11:56Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.4",
-      "latestReleaseDownloads": 5,
-      "totalReleases": 17,
-      "totalAssets": 34,
-      "totalSizeBytes": 45404156,
-      "totalDownloads": 52,
+      "pushedAt": "2027-01-01T12:08:22Z",
+      "latestVersion": "v1.1.5",
+      "latestReleaseName": "AMed v1.1.5",
+      "latestReleaseDate": "2027-01-01T09:41:26Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5",
+      "latestReleaseDownloads": 3,
+      "totalReleases": 18,
+      "totalAssets": 36,
+      "totalSizeBytes": 47414472,
+      "totalDownloads": 55,
       "platformBreakdown": {
-        "Android": 35,
-        "Other": 17
+        "Android": 37,
+        "Other": 18
       },
       "releases": [
+        {
+          "id": 506323920,
+          "tagName": "v1.1.5",
+          "name": "AMed v1.1.5",
+          "publishedAt": "2027-01-01T09:41:26Z",
+          "createdAt": "2027-01-01T09:36:55Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5",
+          "totalDownloads": 3,
+          "assetCount": 2,
+          "totalSizeBytes": 2010316,
+          "platformBreakdown": {
+            "Android": 2,
+            "Other": 1
+          },
+          "assets": [
+            {
+              "id": 982953310,
+              "name": "AMed-v1.1.5.apk",
+              "platform": "Android",
+              "extension": ".apk",
+              "sizeBytes": 2010142,
+              "downloadCount": 2,
+              "sharePercent": 66.7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/AMed-v1.1.5.apk",
+              "createdAt": "2027-01-01T09:41:25Z",
+              "updatedAt": "2027-01-01T09:41:25Z"
+            },
+            {
+              "id": 982953307,
+              "name": "SHA256SUMS.txt",
+              "platform": "Other",
+              "extension": ".txt",
+              "sizeBytes": 174,
+              "downloadCount": 1,
+              "sharePercent": 33.3,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/SHA256SUMS.txt",
+              "createdAt": "2027-01-01T09:41:25Z",
+              "updatedAt": "2027-01-01T09:41:25Z"
+            }
+          ]
+        },
         {
           "id": 504463070,
           "tagName": "v1.1.4",
@@ -4411,13 +4456,13 @@
       "latestReleaseName": "Smart File Sync v4.2.0 — Kernel DMA FastCopy, Sliding Window Engine & Zero-Lag UI",
       "latestReleaseDate": "2026-11-14T05:19:48Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.2.0",
-      "latestReleaseDownloads": 7,
+      "latestReleaseDownloads": 8,
       "totalReleases": 3,
       "totalAssets": 6,
       "totalSizeBytes": 161379497,
-      "totalDownloads": 39,
+      "totalDownloads": 42,
       "platformBreakdown": {
-        "Windows": 28,
+        "Windows": 31,
         "Archive": 11
       },
       "releases": [
@@ -4430,11 +4475,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.2.0",
-          "totalDownloads": 7,
+          "totalDownloads": 8,
           "assetCount": 2,
           "totalSizeBytes": 49475627,
           "platformBreakdown": {
-            "Windows": 6,
+            "Windows": 7,
             "Archive": 1
           },
           "assets": [
@@ -4444,8 +4489,8 @@
               "platform": "Windows",
               "extension": ".exe",
               "sizeBytes": 24759046,
-              "downloadCount": 6,
-              "sharePercent": 85.7,
+              "downloadCount": 7,
+              "sharePercent": 87.5,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.2.0/SmartFileSync.exe",
               "createdAt": "2026-11-14T08:22:02Z",
@@ -4458,7 +4503,7 @@
               "extension": ".zip",
               "sizeBytes": 24716581,
               "downloadCount": 1,
-              "sharePercent": 14.3,
+              "sharePercent": 12.5,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.2.0/SmartFileSync-Portable.zip",
               "createdAt": "2026-11-14T08:22:00Z",
@@ -4475,11 +4520,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.1.0",
-          "totalDownloads": 19,
+          "totalDownloads": 21,
           "assetCount": 2,
           "totalSizeBytes": 55957366,
           "platformBreakdown": {
-            "Windows": 12,
+            "Windows": 14,
             "Archive": 7
           },
           "assets": [
@@ -4489,8 +4534,8 @@
               "platform": "Windows",
               "extension": ".exe",
               "sizeBytes": 27982964,
-              "downloadCount": 12,
-              "sharePercent": 63.2,
+              "downloadCount": 14,
+              "sharePercent": 66.7,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.1.0/SmartFileSync.exe",
               "createdAt": "2026-09-26T04:25:59Z",
@@ -4503,7 +4548,7 @@
               "extension": ".zip",
               "sizeBytes": 27974402,
               "downloadCount": 7,
-              "sharePercent": 36.8,
+              "sharePercent": 33.3,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.1.0/SmartFileSync-Portable.zip",
               "createdAt": "2026-09-26T04:28:29Z",
@@ -5652,6 +5697,96 @@
       ]
     },
     {
+      "name": "VastraFlow",
+      "fullName": "BeginnerAman/VastraFlow",
+      "displayName": "VastraFlow",
+      "description": "100% Offline POS, barcode billing, and inventory management software for retail clothing shops, garment stores, and saree showrooms.",
+      "url": "https://github.com/BeginnerAman/VastraFlow",
+      "homepage": "https://beginneraman.github.io/VastraFlow/",
+      "language": "HTML",
+      "topics": [
+        "barcode-scanner",
+        "billing-software",
+        "clothing-pos",
+        "garment-shop",
+        "inventory-management",
+        "offline-pos",
+        "pos-software",
+        "retail-management",
+        "saree-pos",
+        "windows-desktop"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2026-10-22T09:25:38Z",
+      "latestVersion": "v3.0.0",
+      "latestReleaseName": "VastraFlow v3.0.0 : Windows Desktop Retail POS & Management System",
+      "latestReleaseDate": "2026-10-22T06:06:13Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/VastraFlow/releases/tag/v3.0.0",
+      "latestReleaseDownloads": 6,
+      "totalReleases": 1,
+      "totalAssets": 2,
+      "totalSizeBytes": 66873560,
+      "totalDownloads": 6,
+      "platformBreakdown": {
+        "Windows": 6,
+        "Archive": 0
+      },
+      "releases": [
+        {
+          "id": 420356896,
+          "tagName": "v3.0.0",
+          "name": "VastraFlow v3.0.0 : Windows Desktop Retail POS & Management System",
+          "publishedAt": "2026-10-22T06:06:13Z",
+          "createdAt": "2026-10-22T05:58:56Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/VastraFlow/releases/tag/v3.0.0",
+          "totalDownloads": 6,
+          "assetCount": 2,
+          "totalSizeBytes": 66873560,
+          "platformBreakdown": {
+            "Windows": 6,
+            "Archive": 0
+          },
+          "assets": [
+            {
+              "id": 664843656,
+              "name": "VastraFlow_Setup_v3.0.exe",
+              "platform": "Windows",
+              "extension": ".exe",
+              "sizeBytes": 33682915,
+              "downloadCount": 6,
+              "sharePercent": 100,
+              "contentType": "application/x-msdownload",
+              "downloadUrl": "https://github.com/BeginnerAman/VastraFlow/releases/download/v3.0.0/VastraFlow_Setup_v3.0.exe",
+              "createdAt": "2026-10-22T05:59:57Z",
+              "updatedAt": "2026-10-22T06:06:11Z"
+            },
+            {
+              "id": 664843658,
+              "name": "VastraFlow_Setup_v3.0_With_Manual.zip",
+              "platform": "Archive",
+              "extension": ".zip",
+              "sizeBytes": 33190645,
+              "downloadCount": 0,
+              "sharePercent": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/BeginnerAman/VastraFlow/releases/download/v3.0.0/VastraFlow_Setup_v3.0_With_Manual.zip",
+              "createdAt": "2026-10-22T05:59:57Z",
+              "updatedAt": "2026-10-22T06:06:08Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "PixelPress",
       "fullName": "BeginnerAman/PixelPress",
       "displayName": "PixelPress",
@@ -5757,96 +5892,6 @@
               "downloadUrl": "https://github.com/BeginnerAman/PixelPress/releases/download/v2.1.0/PixelPress-v2.1.0-Portable.zip",
               "createdAt": "2026-11-17T11:34:17Z",
               "updatedAt": "2026-11-17T11:38:15Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "VastraFlow",
-      "fullName": "BeginnerAman/VastraFlow",
-      "displayName": "VastraFlow",
-      "description": "100% Offline POS, barcode billing, and inventory management software for retail clothing shops, garment stores, and saree showrooms.",
-      "url": "https://github.com/BeginnerAman/VastraFlow",
-      "homepage": "https://beginneraman.github.io/VastraFlow/",
-      "language": "HTML",
-      "topics": [
-        "barcode-scanner",
-        "billing-software",
-        "clothing-pos",
-        "garment-shop",
-        "inventory-management",
-        "offline-pos",
-        "pos-software",
-        "retail-management",
-        "saree-pos",
-        "windows-desktop"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "isPrivate": false,
-      "category": null,
-      "icon": null,
-      "pinned": false,
-      "order": null,
-      "pushedAt": "2026-10-22T09:25:38Z",
-      "latestVersion": "v3.0.0",
-      "latestReleaseName": "VastraFlow v3.0.0 : Windows Desktop Retail POS & Management System",
-      "latestReleaseDate": "2026-10-22T06:06:13Z",
-      "latestReleaseUrl": "https://github.com/BeginnerAman/VastraFlow/releases/tag/v3.0.0",
-      "latestReleaseDownloads": 5,
-      "totalReleases": 1,
-      "totalAssets": 2,
-      "totalSizeBytes": 66873560,
-      "totalDownloads": 5,
-      "platformBreakdown": {
-        "Windows": 5,
-        "Archive": 0
-      },
-      "releases": [
-        {
-          "id": 420356896,
-          "tagName": "v3.0.0",
-          "name": "VastraFlow v3.0.0 : Windows Desktop Retail POS & Management System",
-          "publishedAt": "2026-10-22T06:06:13Z",
-          "createdAt": "2026-10-22T05:58:56Z",
-          "prerelease": false,
-          "draft": false,
-          "htmlUrl": "https://github.com/BeginnerAman/VastraFlow/releases/tag/v3.0.0",
-          "totalDownloads": 5,
-          "assetCount": 2,
-          "totalSizeBytes": 66873560,
-          "platformBreakdown": {
-            "Windows": 5,
-            "Archive": 0
-          },
-          "assets": [
-            {
-              "id": 664843656,
-              "name": "VastraFlow_Setup_v3.0.exe",
-              "platform": "Windows",
-              "extension": ".exe",
-              "sizeBytes": 33682915,
-              "downloadCount": 5,
-              "sharePercent": 100,
-              "contentType": "application/x-msdownload",
-              "downloadUrl": "https://github.com/BeginnerAman/VastraFlow/releases/download/v3.0.0/VastraFlow_Setup_v3.0.exe",
-              "createdAt": "2026-10-22T05:59:57Z",
-              "updatedAt": "2026-10-22T06:06:11Z"
-            },
-            {
-              "id": 664843658,
-              "name": "VastraFlow_Setup_v3.0_With_Manual.zip",
-              "platform": "Archive",
-              "extension": ".zip",
-              "sizeBytes": 33190645,
-              "downloadCount": 0,
-              "sharePercent": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/BeginnerAman/VastraFlow/releases/download/v3.0.0/VastraFlow_Setup_v3.0_With_Manual.zip",
-              "createdAt": "2026-10-22T05:59:57Z",
-              "updatedAt": "2026-10-22T06:06:08Z"
             }
           ]
         }

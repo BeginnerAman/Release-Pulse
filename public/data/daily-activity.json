@@ -1,7 +1,7 @@
 {
   "owner": "BeginnerAman",
   "timezone": "UTC",
-  "updatedAt": "2027-01-01T04:58:53.109Z",
+  "updatedAt": "2027-01-01T14:22:57.229Z",
   "baselineDate": "2027-01-01",
   "baselineCapturedAt": "2027-01-01T04:58:53.109Z",
   "baselineAssets": {
@@ -248,19 +248,19 @@
     "515841381": 10,
     "546667937": 39,
     "546672311": 24,
-    "589915169": 12,
+    "589915169": 14,
     "589918242": 7,
     "615342493": 280,
     "615956550": 20,
     "616053349": 13,
-    "664843656": 5,
+    "664843656": 6,
     "664843658": 0,
-    "734036171": 9,
+    "734036171": 10,
     "734038930": 13,
     "739661220": 1,
     "739661222": 3,
     "746816291": 1,
-    "746816330": 6,
+    "746816330": 7,
     "750009145": 3,
     "750190111": 2,
     "750277411": 3,
@@ -476,14 +476,55 @@
     "976870656": 2,
     "976924371": 1,
     "976924372": 1,
-    "976924379": 4
+    "976924379": 4,
+    "982953307": 1,
+    "982953310": 2
   },
   "today": {
     "date": "2027-01-01",
-    "totalDelta": 5,
-    "appsCount": 2,
-    "assetsCount": 5,
+    "totalDelta": 13,
+    "appsCount": 6,
+    "assetsCount": 11,
     "events": [
+      {
+        "assetId": 982953310,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.1.5",
+        "assetName": "AMed-v1.1.5.apk",
+        "platform": "Android",
+        "extension": ".apk",
+        "delta": 2,
+        "currentCount": 2,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/AMed-v1.1.5.apk",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5"
+      },
+      {
+        "assetId": 589915169,
+        "app": "smart-file-sync",
+        "displayName": "smart-file-sync",
+        "tagName": "v4.1.0",
+        "assetName": "SmartFileSync.exe",
+        "platform": "Windows",
+        "extension": ".exe",
+        "delta": 2,
+        "currentCount": 14,
+        "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.1.0/SmartFileSync.exe",
+        "releaseUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.1.0"
+      },
+      {
+        "assetId": 734036171,
+        "app": "ADrop",
+        "displayName": "ADrop",
+        "tagName": "v3.1.0",
+        "assetName": "ADrop.exe",
+        "platform": "Windows",
+        "extension": ".exe",
+        "delta": 1,
+        "currentCount": 10,
+        "downloadUrl": "https://github.com/BeginnerAman/ADrop/releases/download/v3.1.0/ADrop.exe",
+        "releaseUrl": "https://github.com/BeginnerAman/ADrop/releases/tag/v3.1.0"
+      },
       {
         "assetId": 615342493,
         "app": "AirDeck",
@@ -496,6 +537,19 @@
         "currentCount": 280,
         "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
         "releaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0"
+      },
+      {
+        "assetId": 982953307,
+        "app": "AMed-Clinic-Diary",
+        "displayName": "AMed-Clinic-Diary",
+        "tagName": "v1.1.5",
+        "assetName": "SHA256SUMS.txt",
+        "platform": "Other",
+        "extension": ".txt",
+        "delta": 1,
+        "currentCount": 1,
+        "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/SHA256SUMS.txt",
+        "releaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5"
       },
       {
         "assetId": 794917038,
@@ -548,6 +602,32 @@
         "currentCount": 4,
         "downloadUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/download/v1.5.3/ShayariVerse-X-v1.5.3.apk",
         "releaseUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/tag/v1.5.3"
+      },
+      {
+        "assetId": 746816330,
+        "app": "smart-file-sync",
+        "displayName": "smart-file-sync",
+        "tagName": "v4.2.0",
+        "assetName": "SmartFileSync.exe",
+        "platform": "Windows",
+        "extension": ".exe",
+        "delta": 1,
+        "currentCount": 7,
+        "downloadUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/download/v4.2.0/SmartFileSync.exe",
+        "releaseUrl": "https://github.com/BeginnerAman/smart-file-sync/releases/tag/v4.2.0"
+      },
+      {
+        "assetId": 664843656,
+        "app": "VastraFlow",
+        "displayName": "VastraFlow",
+        "tagName": "v3.0.0",
+        "assetName": "VastraFlow_Setup_v3.0.exe",
+        "platform": "Windows",
+        "extension": ".exe",
+        "delta": 1,
+        "currentCount": 6,
+        "downloadUrl": "https://github.com/BeginnerAman/VastraFlow/releases/download/v3.0.0/VastraFlow_Setup_v3.0.exe",
+        "releaseUrl": "https://github.com/BeginnerAman/VastraFlow/releases/tag/v3.0.0"
       }
     ]
   },
