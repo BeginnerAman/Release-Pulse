@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-31T23:03:18.443Z",
+  "generatedAt": "2027-01-01T04:58:53.109Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 896,
+    "totalDownloads": 901,
     "totalApps": 15,
     "totalReleases": 125,
     "totalAssets": 235,
     "totalSizeBytes": 1534584325,
     "platformBreakdown": {
-      "Android": 374,
-      "Archive": 358,
+      "Android": 378,
+      "Archive": 359,
       "Windows": 145,
       "Other": 19
     },
     "extensionBreakdown": {
-      ".apk": 373,
-      ".zip": 358,
+      ".apk": 377,
+      ".zip": 359,
       ".exe": 145,
       ".txt": 19,
       ".aab": 1
@@ -65,13 +65,13 @@
       "latestReleaseName": "AirDeck Pro v3.0.0: Wireless Hardware Companion Bridge",
       "latestReleaseDate": "2026-10-06T11:35:34Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-      "latestReleaseDownloads": 279,
+      "latestReleaseDownloads": 280,
       "totalReleases": 1,
       "totalAssets": 1,
       "totalSizeBytes": 48637581,
-      "totalDownloads": 279,
+      "totalDownloads": 280,
       "platformBreakdown": {
-        "Archive": 279
+        "Archive": 280
       },
       "releases": [
         {
@@ -83,11 +83,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AirDeck/releases/tag/v3.0.0",
-          "totalDownloads": 279,
+          "totalDownloads": 280,
           "assetCount": 1,
           "totalSizeBytes": 48637581,
           "platformBreakdown": {
-            "Archive": 279
+            "Archive": 280
           },
           "assets": [
             {
@@ -96,7 +96,7 @@
               "platform": "Archive",
               "extension": ".zip",
               "sizeBytes": 48637581,
-              "downloadCount": 279,
+              "downloadCount": 280,
               "sharePercent": 100,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/AirDeck/releases/download/v3.0.0/AirDeck-v3.0.0-windows-x64.zip",
@@ -141,13 +141,13 @@
       "latestReleaseName": "ShayariVerse X v1.5.3",
       "latestReleaseDate": "2026-11-26T08:17:42Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/tag/v1.5.3",
-      "latestReleaseDownloads": 14,
+      "latestReleaseDownloads": 16,
       "totalReleases": 47,
       "totalAssets": 87,
       "totalSizeBytes": 351739924,
-      "totalDownloads": 188,
+      "totalDownloads": 192,
       "platformBreakdown": {
-        "Android": 188
+        "Android": 192
       },
       "releases": [
         {
@@ -159,11 +159,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/tag/v1.5.3",
-          "totalDownloads": 14,
+          "totalDownloads": 16,
           "assetCount": 2,
           "totalSizeBytes": 8412490,
           "platformBreakdown": {
-            "Android": 14
+            "Android": 16
           },
           "assets": [
             {
@@ -172,8 +172,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 4206245,
-              "downloadCount": 11,
-              "sharePercent": 78.6,
+              "downloadCount": 12,
+              "sharePercent": 75,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/download/v1.5.3/ShayariVerse-X-Latest.apk",
               "createdAt": "2026-11-26T08:17:40Z",
@@ -185,8 +185,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 4206245,
-              "downloadCount": 3,
-              "sharePercent": 21.4,
+              "downloadCount": 4,
+              "sharePercent": 25,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/download/v1.5.3/ShayariVerse-X-v1.5.3.apk",
               "createdAt": "2026-11-26T08:17:40Z",
@@ -203,11 +203,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/tag/v1.5.2",
-          "totalDownloads": 8,
+          "totalDownloads": 10,
           "assetCount": 2,
           "totalSizeBytes": 8393372,
           "platformBreakdown": {
-            "Android": 8
+            "Android": 10
           },
           "assets": [
             {
@@ -216,7 +216,7 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 4196686,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "sharePercent": 50,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/download/v1.5.2/ShayariVerse-X-Latest.apk",
@@ -229,7 +229,7 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 4196686,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "sharePercent": 50,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/shayariverse-x/releases/download/v1.5.2/ShayariVerse-X-v1.5.2.apk",
