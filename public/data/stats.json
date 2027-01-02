@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2027-01-02T04:32:26.485Z",
+  "generatedAt": "2027-01-02T12:55:17.623Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 913,
-    "totalApps": 15,
-    "totalReleases": 126,
-    "totalAssets": 237,
-    "totalSizeBytes": 1536594641,
+    "totalDownloads": 920,
+    "totalApps": 16,
+    "totalReleases": 127,
+    "totalAssets": 238,
+    "totalSizeBytes": 1583219453,
     "platformBreakdown": {
-      "Android": 384,
-      "Archive": 359,
-      "Windows": 150,
+      "Android": 388,
+      "Archive": 360,
+      "Windows": 152,
       "Other": 20
     },
     "extensionBreakdown": {
-      ".apk": 383,
-      ".zip": 359,
-      ".exe": 150,
+      ".apk": 387,
+      ".zip": 360,
+      ".exe": 152,
       ".txt": 20,
       ".aab": 1
     }
@@ -2172,14 +2172,14 @@
       "latestReleaseName": "ADrop v3.1.0 - Fast Boot, Instant Launch and Re-Open Reliability",
       "latestReleaseDate": "2026-11-11T03:27:01Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/ADrop/releases/tag/v3.1.0",
-      "latestReleaseDownloads": 23,
+      "latestReleaseDownloads": 24,
       "totalReleases": 3,
       "totalAssets": 6,
       "totalSizeBytes": 121816675,
-      "totalDownloads": 129,
+      "totalDownloads": 130,
       "platformBreakdown": {
         "Windows": 78,
-        "Archive": 51
+        "Archive": 52
       },
       "releases": [
         {
@@ -2191,11 +2191,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/ADrop/releases/tag/v3.1.0",
-          "totalDownloads": 23,
+          "totalDownloads": 24,
           "assetCount": 2,
           "totalSizeBytes": 45210839,
           "platformBreakdown": {
-            "Archive": 13,
+            "Archive": 14,
             "Windows": 10
           },
           "assets": [
@@ -2205,8 +2205,8 @@
               "platform": "Archive",
               "extension": ".zip",
               "sizeBytes": 22645339,
-              "downloadCount": 13,
-              "sharePercent": 56.5,
+              "downloadCount": 14,
+              "sharePercent": 58.3,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/BeginnerAman/ADrop/releases/download/v3.1.0/ADrop-Portable.zip",
               "createdAt": "2026-11-11T03:53:16Z",
@@ -2219,7 +2219,7 @@
               "extension": ".exe",
               "sizeBytes": 22565500,
               "downloadCount": 10,
-              "sharePercent": 43.5,
+              "sharePercent": 41.7,
               "contentType": "application/x-msdownload",
               "downloadUrl": "https://github.com/BeginnerAman/ADrop/releases/download/v3.1.0/ADrop.exe",
               "createdAt": "2026-11-11T03:52:11Z",
@@ -5623,13 +5623,13 @@
       "latestReleaseName": "SquadPing Latest Release APK",
       "latestReleaseDate": "2026-11-28T17:41:15Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-      "latestReleaseDownloads": 11,
+      "latestReleaseDownloads": 13,
       "totalReleases": 2,
       "totalAssets": 2,
       "totalSizeBytes": 19697689,
-      "totalDownloads": 12,
+      "totalDownloads": 16,
       "platformBreakdown": {
-        "Android": 12
+        "Android": 16
       },
       "releases": [
         {
@@ -5641,11 +5641,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest",
-          "totalDownloads": 11,
+          "totalDownloads": 13,
           "assetCount": 1,
           "totalSizeBytes": 2331580,
           "platformBreakdown": {
-            "Android": 11
+            "Android": 13
           },
           "assets": [
             {
@@ -5654,7 +5654,7 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 2331580,
-              "downloadCount": 11,
+              "downloadCount": 13,
               "sharePercent": 100,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest/SquadPing.apk",
@@ -5672,11 +5672,11 @@
           "prerelease": true,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/squadping/releases/tag/latest-debug",
-          "totalDownloads": 1,
+          "totalDownloads": 3,
           "assetCount": 1,
           "totalSizeBytes": 17366109,
           "platformBreakdown": {
-            "Android": 1
+            "Android": 3
           },
           "assets": [
             {
@@ -5685,7 +5685,7 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 17366109,
-              "downloadCount": 1,
+              "downloadCount": 3,
               "sharePercent": 100,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/squadping/releases/download/latest-debug/SquadPing-debug.apk",
@@ -5990,6 +5990,83 @@
               "downloadUrl": "https://github.com/BeginnerAman/RenameSense/releases/download/v3.0.0/RenameSense-3.0.0-Portable.zip",
               "createdAt": "2026-11-12T13:48:34Z",
               "updatedAt": "2026-11-12T13:54:43Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PhotoMetaRestorer",
+      "fullName": "BeginnerAman/PhotoMetaRestorer",
+      "displayName": "PhotoMetaRestorer",
+      "description": "Free offline Windows app to restore capture dates, GPS locations, and descriptions from Google Photos Takeout JSON sidecars (GUI alternative to ExifTool)",
+      "url": "https://github.com/BeginnerAman/PhotoMetaRestorer",
+      "homepage": "https://beginneraman.github.io/PhotoMetaRestorer/",
+      "language": "HTML",
+      "topics": [
+        "exif",
+        "ffmpeg",
+        "freeware",
+        "google-photos",
+        "google-takeout",
+        "gps",
+        "heic",
+        "metadata-restorer",
+        "offline",
+        "photo-metadata",
+        "tauri",
+        "windows"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "isPrivate": false,
+      "category": null,
+      "icon": null,
+      "pinned": false,
+      "order": null,
+      "pushedAt": "2027-01-02T07:15:08Z",
+      "latestVersion": "v3.0.1",
+      "latestReleaseName": "PhotoMeta Restorer v3.0.1",
+      "latestReleaseDate": "2027-01-02T06:50:45Z",
+      "latestReleaseUrl": "https://github.com/BeginnerAman/PhotoMetaRestorer/releases/tag/v3.0.1",
+      "latestReleaseDownloads": 2,
+      "totalReleases": 1,
+      "totalAssets": 1,
+      "totalSizeBytes": 46624812,
+      "totalDownloads": 2,
+      "platformBreakdown": {
+        "Windows": 2
+      },
+      "releases": [
+        {
+          "id": 507329453,
+          "tagName": "v3.0.1",
+          "name": "PhotoMeta Restorer v3.0.1",
+          "publishedAt": "2027-01-02T06:50:45Z",
+          "createdAt": "2027-01-02T06:48:44Z",
+          "prerelease": false,
+          "draft": false,
+          "htmlUrl": "https://github.com/BeginnerAman/PhotoMetaRestorer/releases/tag/v3.0.1",
+          "totalDownloads": 2,
+          "assetCount": 1,
+          "totalSizeBytes": 46624812,
+          "platformBreakdown": {
+            "Windows": 2
+          },
+          "assets": [
+            {
+              "id": 988147571,
+              "name": "PhotoMeta-Restorer-3.0.1-x64-setup.exe",
+              "platform": "Windows",
+              "extension": ".exe",
+              "sizeBytes": 46624812,
+              "downloadCount": 2,
+              "sharePercent": 100,
+              "contentType": "application/x-msdownload",
+              "downloadUrl": "https://github.com/BeginnerAman/PhotoMetaRestorer/releases/download/v3.0.1/PhotoMeta-Restorer-3.0.1-x64-setup.exe",
+              "createdAt": "2027-01-02T06:49:39Z",
+              "updatedAt": "2027-01-02T06:50:43Z"
             }
           ]
         }
