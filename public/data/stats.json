@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2027-01-01T23:09:18.136Z",
+  "generatedAt": "2027-01-02T04:32:26.485Z",
   "siteTitle": "Release Pulse",
   "owner": "BeginnerAman",
   "repoName": "Release-Pulse",
   "mode": "auto",
   "totals": {
-    "totalDownloads": 910,
+    "totalDownloads": 913,
     "totalApps": 15,
     "totalReleases": 126,
     "totalAssets": 237,
     "totalSizeBytes": 1536594641,
     "platformBreakdown": {
-      "Android": 381,
+      "Android": 384,
       "Archive": 359,
       "Windows": 150,
       "Other": 20
     },
     "extensionBreakdown": {
-      ".apk": 380,
+      ".apk": 383,
       ".zip": 359,
       ".exe": 150,
       ".txt": 20,
@@ -2341,13 +2341,13 @@
       "latestReleaseName": "AMed v1.1.5",
       "latestReleaseDate": "2027-01-01T09:41:26Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5",
-      "latestReleaseDownloads": 3,
+      "latestReleaseDownloads": 4,
       "totalReleases": 18,
       "totalAssets": 36,
       "totalSizeBytes": 47414472,
-      "totalDownloads": 55,
+      "totalDownloads": 56,
       "platformBreakdown": {
-        "Android": 37,
+        "Android": 38,
         "Other": 18
       },
       "releases": [
@@ -2360,11 +2360,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/tag/v1.1.5",
-          "totalDownloads": 3,
+          "totalDownloads": 4,
           "assetCount": 2,
           "totalSizeBytes": 2010316,
           "platformBreakdown": {
-            "Android": 2,
+            "Android": 3,
             "Other": 1
           },
           "assets": [
@@ -2374,8 +2374,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 2010142,
-              "downloadCount": 2,
-              "sharePercent": 66.7,
+              "downloadCount": 3,
+              "sharePercent": 75,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/AMed-v1.1.5.apk",
               "createdAt": "2027-01-01T09:41:25Z",
@@ -2388,7 +2388,7 @@
               "extension": ".txt",
               "sizeBytes": 174,
               "downloadCount": 1,
-              "sharePercent": 33.3,
+              "sharePercent": 25,
               "contentType": "text/plain; charset=utf-8",
               "downloadUrl": "https://github.com/BeginnerAman/AMed-Clinic-Diary/releases/download/v1.1.5/SHA256SUMS.txt",
               "createdAt": "2027-01-01T09:41:25Z",
@@ -4717,13 +4717,13 @@
       "latestReleaseName": "LumeTime v7.0.0",
       "latestReleaseDate": "2026-11-29T16:09:26Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0",
-      "latestReleaseDownloads": 4,
+      "latestReleaseDownloads": 5,
       "totalReleases": 10,
       "totalAssets": 20,
       "totalSizeBytes": 50359925,
-      "totalDownloads": 29,
+      "totalDownloads": 30,
       "platformBreakdown": {
-        "Android": 29
+        "Android": 30
       },
       "releases": [
         {
@@ -4735,11 +4735,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/LumeTime/releases/tag/v7.0.0",
-          "totalDownloads": 4,
+          "totalDownloads": 5,
           "assetCount": 2,
           "totalSizeBytes": 5160872,
           "platformBreakdown": {
-            "Android": 4
+            "Android": 5
           },
           "assets": [
             {
@@ -4748,8 +4748,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 4171486,
-              "downloadCount": 2,
-              "sharePercent": 50,
+              "downloadCount": 3,
+              "sharePercent": 60,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime-debug.apk",
               "createdAt": "2026-11-29T16:09:25Z",
@@ -4762,7 +4762,7 @@
               "extension": ".apk",
               "sizeBytes": 989386,
               "downloadCount": 2,
-              "sharePercent": 50,
+              "sharePercent": 40,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/LumeTime/releases/download/v7.0.0/LumeTime.apk",
               "createdAt": "2026-11-29T16:09:26Z",
@@ -5198,13 +5198,13 @@
       "latestReleaseName": "LumeRead v1.3.1",
       "latestReleaseDate": "2026-12-31T08:40:19Z",
       "latestReleaseUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
-      "latestReleaseDownloads": 6,
+      "latestReleaseDownloads": 7,
       "totalReleases": 8,
       "totalAssets": 18,
       "totalSizeBytes": 57381396,
-      "totalDownloads": 28,
+      "totalDownloads": 29,
       "platformBreakdown": {
-        "Android": 26,
+        "Android": 27,
         "Other": 2
       },
       "releases": [
@@ -5217,11 +5217,11 @@
           "prerelease": false,
           "draft": false,
           "htmlUrl": "https://github.com/BeginnerAman/LumeRead/releases/tag/v1.3.1",
-          "totalDownloads": 6,
+          "totalDownloads": 7,
           "assetCount": 3,
           "totalSizeBytes": 7620082,
           "platformBreakdown": {
-            "Android": 5,
+            "Android": 6,
             "Other": 1
           },
           "assets": [
@@ -5231,8 +5231,8 @@
               "platform": "Android",
               "extension": ".apk",
               "sizeBytes": 2140004,
-              "downloadCount": 4,
-              "sharePercent": 66.7,
+              "downloadCount": 5,
+              "sharePercent": 71.4,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-release.apk",
               "createdAt": "2026-12-31T08:40:18Z",
@@ -5245,7 +5245,7 @@
               "extension": ".apk",
               "sizeBytes": 5479906,
               "downloadCount": 1,
-              "sharePercent": 16.7,
+              "sharePercent": 14.3,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/LumeRead-debug.apk",
               "createdAt": "2026-12-31T08:40:18Z",
@@ -5258,7 +5258,7 @@
               "extension": ".txt",
               "sizeBytes": 172,
               "downloadCount": 1,
-              "sharePercent": 16.7,
+              "sharePercent": 14.3,
               "contentType": "text/plain",
               "downloadUrl": "https://github.com/BeginnerAman/LumeRead/releases/download/v1.3.1/SHA256SUMS.txt",
               "createdAt": "2026-12-31T08:40:18Z",
